@@ -1,0 +1,10 @@
+# 学术 CV 解析器 — 运行环境
+# 说明：本机系统 Python 的 site-packages 不可写、pip 临时目录受限，
+#      实际安装在项目内的 .venv（见 docs/PROJECT_PLAN.md §9）。
+#      运行一律用： .venv/Scripts/python.exe
+pymupdf==2.2
+
+# 离线安装（推荐，本机已缓存 wheel）：
+#   .venv/Scripts/python.exe -c "import zipfile;zipfile.ZipFile('.pip-cache/wheels/pymupdf-2.2-cp311-abi3-win_amd64.whl').extractall('.venv/Lib/site-packages')"
+# 联网环境的正常安装：
+#   .venv/Scripts/python.exe -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple

@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-12-05T10:40:58+08:00",
+  "source_sha256": "253574db89aeb882c2d363dd9ab676325df04b068306c6fedcb8aceef2060622",
+  "counts": {
+    "total": 2,
+    "by_collection": {
+      "publications": 2
+    },
+    "unparsed_sections": 7,
+    "unparsed_blocks": 408
+  },
+  "items": [
+    {
+      "id": "pub:2018:neural-information-processing",
+      "collection": "publications",
+      "status": "inferred",
+      "reasons": [
+        "title_inferred_from_eds"
+      ],
+      "page": 13,
+      "block": 2,
+      "lines": [
+        0,
+        2
+      ],
+      "raw_text": "1. Long Cheng, Andrew C.S. Leung, Seiichi Ozawa (Eds), Neural Information Processing, Springer Lecture Notes in Computer\nScience, vols. 11301-11307, Proceedings of the 25th International Conference on Neural Information Processing (ICONIP 2018),\nSiem Reap, Cambodia, December 13-16, 2018.",
+      "evidence": "(Eds) 之后原文：Neural Information Processing, Springer Lecture Notes in Computer Science, vols. 11301-11307, Proceedings of the 25th International Conference on Neural Information Processing (ICONIP 2018), Siem Reap, Cambodia, December 13-16, 2018.",
+      "suggested_action": "核对标题；确认后写入 cms/overrides.json 的 confirm"
+    },
+    {
+      "id": "pub:2016:advances-in-neural-networks",
+      "collection": "publications",
+      "status": "inferred",
+      "reasons": [
+        "title_inferred_from_eds"
+      ],
+      "page": 13,
+      "block": 3,
+      "lines": [
+        0,
+        2
+      ],
+      "raw_text": "2. Long Cheng, Qingshan Liu, Andrey Ronzhin (Eds), Advances in Neural Networks, Springer Lecture Notes in Computer\nScience, vol. 9719, Proceedings of the 13th International Symposium on Neural Networks (ISNN 2016), St. Petersburg, Russia,\nJuly 6-8, 2016.",
+      "evidence": "(Eds) 之后原文：Advances in Neural Networks, Springer Lecture Notes in Computer Science, vol. 9719, Proceedings of the 13th International Symposium on Neural Networks (ISNN 2016), St. Petersburg, Russia, July 6-8, 2016.",
+      "suggested_action": "核对标题；确认后写入 cms/overrides.json 的 confirm"
+    }
+  ],
+  "unparsed_sections": [
+    {
+      "key": "professional_activities",
+      "title": "Professional Activities",
+      "blocks": 191,
+      "pages": [
+        2,
+        7
+      ],
+      "note": "未解析栏目，内容保存在 raw_sections"
+    },
+    {
+      "key": "projects",
+      "title": "Funding & Project",
+      "blocks": 72,
+      "pages": [
+        7,
+        9
+      ],
+      "note": "未解析栏目，内容保存在 raw_sections"
+    },
+    {
+      "key": "teaching",
+      "title": "Teaching",
+      "blocks": 3,
+      "pages": [
+        9,
+        9
+      ],
+      "note": "未解析栏目，内容保存在 raw_sections"
+    },
+    {
+      "key": "awards",
+      "title": "Honors and Awards",
+      "blocks": 93,
+      "pages": [
+        9,
+        11
+      ],
+      "note": "未解析栏目，内容保存在 raw_sections"
+    },
+    {
+      "key": "students",
+      "title": "Students",
+      "blocks": 42,
+      "pages": [
+        11,
+        12
+      ],
+      "note": "未解析栏目，内容保存在 raw_sections"
+    },
+    {
+      "key": "patents",
+      "title": "Patents",
+      "blocks": 6,
+      "pages": [
+        12,
+        12
+      ],
+      "note": "未解析栏目，内容保存在 raw_sections"
+    },
+    {
+      "key": "references",
+      "title": "References",
+      "blocks": 1,
+      "pages": [
+        30,
+        30
+      ],
+      "note": "未解析栏目，内容保存在 raw_sections"
+    }
+  ]
+}

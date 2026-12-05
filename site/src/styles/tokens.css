@@ -1,0 +1,26 @@
+/**
+ * 设计令牌。Phase 2 细化，这里先定骨架：
+ * 主色取自 CV 自己的章节标题色 #701112，让站点和 PDF 视觉同源。
+ */
+:root {
+  --accent: #701112;
+  --accent-soft: #f6ecec;
+
+  --ink: #1c1c1c;
+  --ink-muted: #5c5c5c;
+  --ink-faint: #8a8a8a;
+
+  --bg: #ffffff;
+  --bg-soft: #faf9f7;
+  --line: #e4e1dc;
+
+  --container: 1080px;
+  --gutter: 1.5rem;
+
+  --font-serif: 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius: 6px;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 6%);
+}

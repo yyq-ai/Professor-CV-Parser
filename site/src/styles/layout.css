@@ -1,0 +1,354 @@
+/* ── 容器 ─────────────────────────────────────────────── */
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* ── 顶栏 ─────────────────────────────────────────────── */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgb(255 255 255 / 96%);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header__inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 64px;
+}
+
+.site-brand {
+  display: flex;
+  flex-direction: column;
+  color: inherit;
+  text-decoration: none;
+  line-height: 1.15;
+}
+
+.site-brand__name {
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.site-brand__sub {
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.site-nav__link {
+  font-size: 0.8125rem;
+  color: var(--ink-muted);
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+
+.site-nav__link:hover {
+  color: var(--ink);
+}
+
+.site-nav__link.is-active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.site-nav__short {
+  display: none;
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.nav-toggle__bar {
+  display: block;
+  width: 18px;
+  height: 2px;
+  margin-inline: auto;
+  background: var(--ink);
+}
+
+/* ── 页面 ─────────────────────────────────────────────── */
+
+.page {
+  padding-block: 3rem 4rem;
+}
+
+.page__header {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.page__title {
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  margin-bottom: 0.25rem;
+}
+
+.page__lede {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* ── 首页 hero ────────────────────────────────────────── */
+
+.hero {
+  max-width: 46rem;
+  padding-block: 4.5rem 3rem;
+}
+
+.hero__eyebrow {
+  margin-bottom: 0.75rem;
+  color: var(--accent);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hero__name {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  margin-bottom: 0.75rem;
+}
+
+.hero__affiliation {
+  max-width: 40rem;
+  color: var(--ink-muted);
+  font-size: 1.0625rem;
+}
+
+.hero__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  font-size: 0.9375rem;
+  list-style: none;
+}
+
+/* ── 冒烟区块（Phase 1 用，Phase 2 会移除）───────────── */
+
+.smoke {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.smoke__title {
+  margin-bottom: 0;
+  color: var(--ink-faint);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.smoke__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.25rem 2rem;
+  margin: 1.5rem 0;
+}
+
+.smoke__grid dt {
+  color: var(--ink-faint);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.smoke__grid dd {
+  margin: 0.25rem 0 0;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+}
+
+.dev-note {
+  margin-top: 1.5rem;
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--line);
+  color: var(--ink-faint);
+  font-size: 0.8125rem;
+}
+
+/* ── 通用内容 ─────────────────────────────────────────── */
+
+.prose {
+  max-width: 42rem;
+  color: var(--ink-muted);
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.tag {
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg-soft);
+  font-size: 0.875rem;
+}
+
+.state {
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+  color: var(--ink-muted);
+}
+
+.state--error {
+  background: #fdf4f3;
+  border-left: 3px solid var(--accent);
+}
+
+.state__hint {
+  margin-bottom: 0;
+  font-size: 0.875rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.9375rem;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #8a1618;
+}
+
+/* ── 页脚 ─────────────────────────────────────────────── */
+
+.site-footer {
+  margin-top: 4rem;
+  padding-block: 2rem;
+  border-top: 1px solid var(--line);
+  background: var(--bg-soft);
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  justify-content: space-between;
+}
+
+.site-footer__line {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.site-footer__meta {
+  margin: 0;
+  color: var(--ink-faint);
+  font-size: 0.8125rem;
+}
+
+/* ── 响应式 ───────────────────────────────────────────── */
+
+@media (max-width: 980px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.5rem var(--gutter) 1rem;
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .site-nav.is-open {
+    display: flex;
+  }
+
+  .site-nav__link {
+    width: 100%;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .site-nav__link.is-active {
+    border-bottom-color: var(--line);
+  }
+
+  .site-nav__full {
+    display: none;
+  }
+
+  .site-nav__short {
+    display: inline;
+  }
+
+  .hero {
+    padding-block: 3rem 2rem;
+  }
+}
+
+/* ── 打印 ─────────────────────────────────────────────── */
+
+@media print {
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .dev-note {
+    display: none;
+  }
+
+  body {
+    color: #000;
+  }
+
+  .page {
+    padding-block: 0;
+  }
+}

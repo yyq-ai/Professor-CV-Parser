@@ -1,0 +1,38 @@
+import { Route, Routes } from 'react-router-dom'
+import { CvProvider } from './data/CvProvider'
+import Navbar from './components/layout/Navbar'
+import Footer from './components/layout/Footer'
+import HomePage from './pages/HomePage'
+import ResearchPage from './pages/ResearchPage'
+import PublicationsPage from './pages/PublicationsPage'
+import TeachingPage from './pages/TeachingPage'
+import ActivitiesPage from './pages/ActivitiesPage'
+import AwardsPage from './pages/AwardsPage'
+import PatentsPage from './pages/PatentsPage'
+import FundingPage from './pages/FundingPage'
+import CvPage from './pages/CvPage'
+import NotFoundPage from './pages/NotFoundPage'
+
+export default function App() {
+  return (
+    <CvProvider>
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/research" element={<ResearchPage />} />
+        <Route path="/publications" element={<PublicationsPage />} />
+        <Route path="/teaching" element={<TeachingPage />} />
+        <Route path="/activities" element={<ActivitiesPage />} />
+        <Route path="/awards" element={<AwardsPage />} />
+        <Route path="/patents" element={<PatentsPage />} />
+        <Route path="/funding" element={<FundingPage />} />
+        <Route path="/cv" element={<CvPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Routes>
+      <Footer />
+    </CvProvider>
+  )
+}
