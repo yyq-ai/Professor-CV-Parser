@@ -34,6 +34,10 @@ export interface Profile {
   title: string | null
   affiliations: Affiliation[]
   contact: Contact
+  /** PDF 页脚里的元信息，目前只有 CV 的更新日期 */
+  meta?: {
+    last_updated?: { raw: string; iso: string | null } | null
+  }
 }
 
 export interface PersonName {

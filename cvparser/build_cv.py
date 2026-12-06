@@ -20,7 +20,7 @@ from datetime import datetime
 
 from . import ids, overrides as overrides_mod
 
-SCHEMA_VERSION = "1.1.0"
+SCHEMA_VERSION = "1.2.0"
 
 # 判断一行冒号前是不是"字段名"：字母开头、只含常见标签字符、长度合理。
 # 这样 `https://…` 不会被当成键 "https"。
@@ -128,6 +128,26 @@ def build(sections_doc: dict, items_doc: dict, registry: ids.IdRegistry,
 
 # ---------------- profile ----------------
 
+def _footer_last_update(sections_doc: dict) -> dict | None:
+    """从页脚 `Last update: September 28, 2026` 抽 CV 的更新日期。
+
+    页脚不属于任何章节，落在 sections_doc["unassigned"] 里（reason=footer）。
+    这是"PDF 里有、其他字段都拿不到"的唯一一条元信息，网页页脚要用。
+    抽不到就返回 None，不拿别的东西顶替。
+    """
+    for item in sections_doc.get("unassigned") or []:
+        match = re.search(r"Last update:\s*([A-Za-z]+ \d{1,2}, \d{4})", item.get("text") or "")
+        if not match:
+            continue
+        raw = match.group(1)
+        try:
+            parsed = datetime.strptime(raw, "%B %d, %Y")
+        except ValueError:
+            return {"raw": raw, "iso": None}
+        return {"raw": raw, "iso": parsed.strftime("%Y-%m-%d")}
+    return None
+
+
 def build_profile(sections_doc: dict) -> dict:
     """从 Basic Information 章节抽个人信息。
 
@@ -170,6 +190,7 @@ def build_profile(sections_doc: dict) -> dict:
             "homepages": homepages,
             "scholar": scholar,
         },
+        "meta": {"last_updated": _footer_last_update(sections_doc)},
         "source": {"refs": refs},
     }
 

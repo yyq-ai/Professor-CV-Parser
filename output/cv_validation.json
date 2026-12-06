@@ -3,10 +3,6 @@
   "errors": [],
   "warnings": [
     {
-      "code": "inferred_titles",
-      "detail": "2 条标题是推断的，需人工确认：['pub:2018:neural-information-processing', 'pub:2016:advances-in-neural-networks']"
-    },
-    {
       "code": "raw_sections_present",
       "detail": "408 个文本块属于未解析栏目：['Professional Activities', 'Funding & Project', 'Teaching', 'Honors and Awards', 'Students', 'Patents', 'References']"
     }
@@ -23,6 +19,6 @@
     "raw_sections": 7,
     "raw_blocks": 408
   },
-  "generated_at": "2026-12-05T10:40:58+08:00",
+  "generated_at": "2026-12-06T22:48:26+08:00",
   "source_sha256": "253574db89aeb882c2d363dd9ab676325df04b068306c6fedcb8aceef2060622"
 }

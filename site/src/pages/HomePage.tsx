@@ -1,6 +1,6 @@
-import { useEffect } from 'react'
 import { useCvData } from '../data/CvProvider'
 import { useReveal } from '../hooks/useReveal'
+import { usePageMeta } from '../hooks/usePageMeta'
 import DataBoundary from '../components/ui/DataBoundary'
 import Hero from '../components/sections/Hero'
 import ResearchCards from '../components/sections/ResearchCards'
@@ -21,11 +21,17 @@ export default function HomePage() {
   const state = useCvData()
   useReveal(state.status === 'ready')
 
-  // 首页自己的标签标题；内页由 PageShell 负责，互不覆盖
-  useEffect(() => {
-    if (state.status !== 'ready') return
-    document.title = `${state.data.profile.name.display} — Curriculum Vitae`
-  }, [state])
+  const ready = state.status === 'ready'
+  const name = ready ? state.data.profile.name.display : 'Long Cheng'
+  const affiliation = ready ? state.data.profile.affiliations[0]?.name : null
+  const role = ready ? state.data.profile.title : null
+
+  // 首页自己的标签标题与描述；内页由 PageShell 负责，互不覆盖
+  usePageMeta(
+    `${name} — Curriculum Vitae`,
+    [role, affiliation].filter(Boolean).join(', ') +
+      '. Publications, teaching, awards, patents and the full curriculum vitae.',
+  )
 
   return (
     <main id="main">

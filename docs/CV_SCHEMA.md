@@ -426,3 +426,18 @@
 
 **渲染建议**：`white-space: pre-line` 直接显示 `raw_text`，按 `order` 排序；
 不要尝试从文本里再拆条目（那是 parser 的活）。
+
+---
+
+## 15. profile.meta（v1.2.0 新增）
+
+PDF 页脚带有 `Last update: September 28, 2026`，它不属于任何章节（落在 `unassigned` 里，
+`reason=footer`）。这是唯一一条"PDF 里有、结构化字段拿不到"的元信息，网页页脚需要它。
+
+| 字段 | 类型 | 用途 | 必填 | 来源 | 缺失时 |
+|---|---|---|---|---|---|
+| `profile.meta.last_updated.raw` | string | 原样日期，如 `September 28, 2026` | 否 | 页脚 | 整个 `meta` 可缺省 |
+| `profile.meta.last_updated.iso` | string \| null | 规范化 `2026-09-28`，便于机器读 | 否 | 由 raw 解析 | 解析失败为 null |
+
+**为什么要单独放**：`generated_at` 是"这次解析跑的时间"，`last_updated` 是"这份 CV 最后修订的时间"，
+两者含义不同，不能互相顶替。网页应优先显示 `last_updated`。

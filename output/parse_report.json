@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T10:40:58+08:00",
+  "generated_at": "2026-12-06T22:48:26+08:00",
   "source_sha256": "253574db89aeb882c2d363dd9ab676325df04b068306c6fedcb8aceef2060622",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "collections": [
     {
       "key": "work",
@@ -151,8 +151,8 @@
       "title": "Publications",
       "items": 320,
       "review": {
-        "ok": 318,
-        "inferred": 2,
+        "ok": 320,
+        "inferred": 0,
         "partial": 0
       },
       "fields": [
@@ -288,6 +288,6 @@
   "totals": {
     "items": 340,
     "raw_blocks": 408,
-    "review_pending": 2
+    "review_pending": 0
   }
 }

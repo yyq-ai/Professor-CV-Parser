@@ -8,7 +8,7 @@
   /* 文字 */
   --ink: #15171a;
   --muted: #575d66;
-  --faint: #8b8f97;
+  --faint: #666b72;
 
   /* 主色（取自 CV 章节标题色 #701112，提亮并降饱和） */
   --wine: #82272f;
@@ -20,7 +20,7 @@
   --sage-soft: #f1f5f1;
 
   /* 点缀金 */
-  --gold: #a8875a;
+  --gold: #7a5c35;
   --gold-bright: #c0a175;
   --gold-soft: #f8f0e2;
 
