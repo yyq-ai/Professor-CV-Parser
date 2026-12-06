@@ -1,0 +1,293 @@
+{
+  "generated_at": "2026-12-06T22:48:26+08:00",
+  "source_sha256": "253574db89aeb882c2d363dd9ab676325df04b068306c6fedcb8aceef2060622",
+  "schema_version": "1.2.0",
+  "collections": [
+    {
+      "key": "work",
+      "title": "Work Experience",
+      "items": 13,
+      "review": {
+        "ok": 13,
+        "inferred": 0,
+        "partial": 0
+      },
+      "fields": [
+        {
+          "name": "position",
+          "filled": 13,
+          "rate": 1.0
+        },
+        {
+          "name": "organization",
+          "filled": 13,
+          "rate": 1.0
+        },
+        {
+          "name": "department",
+          "filled": 12,
+          "rate": 0.923
+        },
+        {
+          "name": "location",
+          "filled": 13,
+          "rate": 1.0
+        },
+        {
+          "name": "start",
+          "filled": 13,
+          "rate": 1.0
+        },
+        {
+          "name": "end",
+          "filled": 8,
+          "rate": 0.615
+        },
+        {
+          "name": "dates_status",
+          "filled": 13,
+          "rate": 1.0
+        },
+        {
+          "name": "description",
+          "filled": 0,
+          "rate": 0.0
+        }
+      ],
+      "duplicates": {
+        "doi": [],
+        "title_year": []
+      }
+    },
+    {
+      "key": "education",
+      "title": "Educational Background",
+      "items": 2,
+      "review": {
+        "ok": 2,
+        "inferred": 0,
+        "partial": 0
+      },
+      "fields": [
+        {
+          "name": "degree",
+          "filled": 2,
+          "rate": 1.0
+        },
+        {
+          "name": "degree_level",
+          "filled": 2,
+          "rate": 1.0
+        },
+        {
+          "name": "major",
+          "filled": 2,
+          "rate": 1.0
+        },
+        {
+          "name": "institution",
+          "filled": 2,
+          "rate": 1.0
+        },
+        {
+          "name": "department",
+          "filled": 2,
+          "rate": 1.0
+        },
+        {
+          "name": "location",
+          "filled": 2,
+          "rate": 1.0
+        },
+        {
+          "name": "start",
+          "filled": 2,
+          "rate": 1.0
+        },
+        {
+          "name": "end",
+          "filled": 2,
+          "rate": 1.0
+        },
+        {
+          "name": "advisors",
+          "filled": 2,
+          "rate": 1.0
+        },
+        {
+          "name": "honors",
+          "filled": 2,
+          "rate": 1.0
+        }
+      ],
+      "duplicates": {
+        "doi": [],
+        "title_year": []
+      }
+    },
+    {
+      "key": "research_interests",
+      "title": "Research Interests",
+      "items": 5,
+      "review": {
+        "ok": 5,
+        "inferred": 0,
+        "partial": 0
+      },
+      "fields": [
+        {
+          "name": "label",
+          "filled": 5,
+          "rate": 1.0
+        }
+      ],
+      "duplicates": {
+        "doi": [],
+        "title_year": []
+      }
+    },
+    {
+      "key": "publications",
+      "title": "Publications",
+      "items": 320,
+      "review": {
+        "ok": 320,
+        "inferred": 0,
+        "partial": 0
+      },
+      "fields": [
+        {
+          "name": "title",
+          "filled": 320,
+          "rate": 1.0
+        },
+        {
+          "name": "venue",
+          "filled": 320,
+          "rate": 1.0
+        },
+        {
+          "name": "year",
+          "filled": 320,
+          "rate": 1.0
+        },
+        {
+          "name": "doi",
+          "filled": 11,
+          "rate": 0.034
+        },
+        {
+          "name": "volume",
+          "filled": 209,
+          "rate": 0.653
+        },
+        {
+          "name": "pages",
+          "filled": 261,
+          "rate": 0.816
+        },
+        {
+          "name": "note",
+          "filled": 42,
+          "rate": 0.131
+        }
+      ],
+      "duplicates": {
+        "doi": [],
+        "title_year": []
+      }
+    }
+  ],
+  "publications_stats": {
+    "by_group": {
+      "book_chapter": 1,
+      "chinese_journal": 7,
+      "conference": 116,
+      "edited_book": 2,
+      "editorial": 6,
+      "journal": 188
+    },
+    "by_year": {
+      "2006": 3,
+      "2007": 5,
+      "2008": 10,
+      "2009": 7,
+      "2010": 7,
+      "2011": 11,
+      "2012": 6,
+      "2013": 8,
+      "2014": 10,
+      "2015": 13,
+      "2016": 21,
+      "2017": 17,
+      "2018": 13,
+      "2019": 11,
+      "2020": 13,
+      "2021": 33,
+      "2022": 28,
+      "2023": 27,
+      "2024": 19,
+      "2025": 29,
+      "2026": 29
+    },
+    "with_doi": 11,
+    "with_volume": 209,
+    "with_pages": 261
+  },
+  "raw_sections": [
+    {
+      "key": "professional_activities",
+      "title": "Professional Activities",
+      "blocks": 191,
+      "parsed": false,
+      "note": "未解析，仅透传原文"
+    },
+    {
+      "key": "projects",
+      "title": "Funding & Project",
+      "blocks": 72,
+      "parsed": false,
+      "note": "未解析，仅透传原文"
+    },
+    {
+      "key": "teaching",
+      "title": "Teaching",
+      "blocks": 3,
+      "parsed": false,
+      "note": "未解析，仅透传原文"
+    },
+    {
+      "key": "awards",
+      "title": "Honors and Awards",
+      "blocks": 93,
+      "parsed": false,
+      "note": "未解析，仅透传原文"
+    },
+    {
+      "key": "students",
+      "title": "Students",
+      "blocks": 42,
+      "parsed": false,
+      "note": "未解析，仅透传原文"
+    },
+    {
+      "key": "patents",
+      "title": "Patents",
+      "blocks": 6,
+      "parsed": false,
+      "note": "未解析，仅透传原文"
+    },
+    {
+      "key": "references",
+      "title": "References",
+      "blocks": 1,
+      "parsed": false,
+      "note": "未解析，仅透传原文"
+    }
+  ],
+  "totals": {
+    "items": 340,
+    "raw_blocks": 408,
+    "review_pending": 0
+  }
+}
