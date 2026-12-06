@@ -40,7 +40,7 @@ src/data/types.ts      cv.json 的类型，逐字段对照 schema 1.1.0
 src/data/useCv.ts      加载 + schema 版本校验（1.x 以外直接报错）
 src/data/selectors.ts  取栏目、算统计（所有数字现算，不硬编码）
 src/lib/rawText.ts     未结构化栏目的唯一清洗入口（只排版，不回写数据）
-src/routes.ts          9 条路由，Navbar 与 Routes 共用
+src/routes.ts          8 条路由（首页 + 6 栏目 + CV），Navbar 与 Routes 共用
 ```
 
 ## 三个必须知道的约束

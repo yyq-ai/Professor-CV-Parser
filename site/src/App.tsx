@@ -1,9 +1,8 @@
-import { Route, Routes } from 'react-router-dom'
+import { Navigate, Route, Routes } from 'react-router-dom'
 import { CvProvider } from './data/CvProvider'
 import Navbar from './components/layout/Navbar'
 import Footer from './components/layout/Footer'
 import HomePage from './pages/HomePage'
-import ResearchPage from './pages/ResearchPage'
 import PublicationsPage from './pages/PublicationsPage'
 import TeachingPage from './pages/TeachingPage'
 import ActivitiesPage from './pages/ActivitiesPage'
@@ -22,7 +21,8 @@ export default function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/research" element={<ResearchPage />} />
+        {/* 研究兴趣已并入首页，旧地址重定向，避免外部链接失效 */}
+        <Route path="/research" element={<Navigate to="/" replace />} />
         <Route path="/publications" element={<PublicationsPage />} />
         <Route path="/teaching" element={<TeachingPage />} />
         <Route path="/activities" element={<ActivitiesPage />} />

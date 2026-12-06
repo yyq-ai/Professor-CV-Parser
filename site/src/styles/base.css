@@ -16,18 +16,20 @@ body {
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.65;
-  text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
+/* 现代做法：只有姓名和大数字用衬线，其余标题用无衬线 */
 h1,
 h2,
-h3 {
-  font-family: var(--font-serif);
+h3,
+h4 {
+  margin: 0 0 0.5em;
+  font-family: var(--font-sans);
   font-weight: 600;
   line-height: 1.2;
-  margin: 0 0 0.5em;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
 }
 
 p {
@@ -35,21 +37,16 @@ p {
 }
 
 a {
-  color: var(--accent);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 2px;
-}
-
-a:hover {
-  text-decoration-thickness: 2px;
+  color: var(--wine);
+  text-decoration: none;
 }
 
 code {
   font-family: var(--font-mono);
   font-size: 0.875em;
-  background: var(--bg-soft);
+  background: var(--warm);
   border: 1px solid var(--line);
-  border-radius: 3px;
+  border-radius: 4px;
   padding: 0.05em 0.35em;
 }
 
@@ -60,11 +57,11 @@ ol {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--wine);
   outline-offset: 2px;
 }
 
-/* 无障碍：仅供读屏 */
+/* 仅供读屏 */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -81,10 +78,10 @@ ol {
   position: absolute;
   left: -999px;
   top: 0;
-  background: var(--accent);
-  color: #fff;
-  padding: 0.5rem 1rem;
   z-index: 100;
+  padding: 0.5rem 1rem;
+  background: var(--wine);
+  color: #fff;
 }
 
 .skip-link:focus {
@@ -99,7 +96,12 @@ ol {
   *,
   *::before,
   *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
+    animation-duration: 0.001ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
   }
 }

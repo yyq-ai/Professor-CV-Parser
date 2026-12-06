@@ -1,26 +1,54 @@
 /**
- * 设计令牌。Phase 2 细化，这里先定骨架：
- * 主色取自 CV 自己的章节标题色 #701112，让站点和 PDF 视觉同源。
+ * 设计令牌 —— 全站唯一的颜色/字体/尺寸来源。
+ *
+ * 基调：暖米底 + 酒红主色 + 沙金点缀 + 鼠尾草绿作第二强调。
+ * 刻意不用纯白：页面底 #FAF6F1，卡片面 #FFFCF8，避免大片刺眼的白。
  */
 :root {
-  --accent: #701112;
-  --accent-soft: #f6ecec;
+  /* 文字 */
+  --ink: #15171a;
+  --muted: #575d66;
+  --faint: #8b8f97;
 
-  --ink: #1c1c1c;
-  --ink-muted: #5c5c5c;
-  --ink-faint: #8a8a8a;
+  /* 主色（取自 CV 章节标题色 #701112，提亮并降饱和） */
+  --wine: #82272f;
+  --wine-bright: #9a3a44;
+  --wine-soft: #f6e9ea;
 
-  --bg: #ffffff;
-  --bg-soft: #faf9f7;
-  --line: #e4e1dc;
+  /* 第二强调 */
+  --sage: #7c8a7b;
+  --sage-soft: #f1f5f1;
 
-  --container: 1080px;
-  --gutter: 1.5rem;
+  /* 点缀金 */
+  --gold: #a8875a;
+  --gold-bright: #c0a175;
+  --gold-soft: #f8f0e2;
 
-  --font-serif: 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+  /* 中性 */
+  --sand: #e7dacb;
+  --line: #e3dcd4;
+  --line-soft: #efe8e1;
+
+  /* 背景 */
+  --bg: #faf6f1;
+  --surface: #fffcf8;
+  --warm: #f6efe8;
+  --warm-deep: #f1e4da;
+
+  /* 字体 */
+  --font-serif: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
   --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  --radius: 6px;
-  --shadow-sm: 0 1px 2px rgb(0 0 0 / 6%);
+  /* 布局 */
+  --container: 1080px;
+  --gutter: 24px;
+  --radius: 14px;
+  --radius-sm: 9px;
+
+  /* 动效 */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-fast: 0.22s;
+  --dur-mid: 0.42s;
+  --dur-slow: 0.54s;
 }

@@ -38,6 +38,47 @@ export function getRawSection(cv: CvDocument, key: string): RawSection | undefin
   return cv.raw_sections.find((s) => s.key === key)
 }
 
+/* ── 研究兴趣 ↔ 论文的模糊关联 ───────────────────────────── */
+
+const STOP_WORDS = new Set([
+  'of', 'and', 'the', 'for', 'with', 'based', 'using', 'in', 'on', 'a', 'an', 'to',
+])
+
+/**
+ * 每个研究兴趣额外补充的同义词（人工挑选，仅用于计数匹配）。
+ * 缺席的标签会自动用标签自身的词，不会报错。
+ */
+const TAG_EXTRA_KEYWORDS: Record<string, string[]> = {
+  'rehabilitation robot': ['exoskeleton'],
+  'human-robot interaction': ['physical human'],
+  'tactile perception': ['haptic', 'touch'],
+  'intelligent control': ['adaptive control'],
+  'neural networks': ['spiking'],
+}
+
+export function tagKeywords(label: string): string[] {
+  const base = label
+    .toLowerCase()
+    .split(/[^a-z-]+/)
+    .filter((w) => w.length > 2 && !STOP_WORDS.has(w))
+  const extra = TAG_EXTRA_KEYWORDS[label.toLowerCase()] ?? []
+  return Array.from(new Set([...base, ...extra]))
+}
+
+/**
+ * 标签命中的论文条数 —— **按标题关键词匹配，不是人工标注**。
+ * 卡片上会写明 "matched by keyword"，不假装这是精确分类。
+ */
+export function tagMatchCount(cv: CvDocument, label: string): number {
+  const keywords = tagKeywords(label)
+  if (!keywords.length) return 0
+  const normalize = (s: string) => s.toLowerCase().replace(/[–—]/g, '-')
+  return getPublications(cv).filter((p) => {
+    const title = normalize(p.data.title ?? '')
+    return keywords.some((k) => title.includes(k))
+  }).length
+}
+
 /* ── publications 统计 ───────────────────────────────────── */
 
 /**

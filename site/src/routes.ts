@@ -20,13 +20,6 @@ export const NAV_ITEMS: NavItem[] = [
     title: 'Home',
   },
   {
-    path: '/research',
-    label: 'Research',
-    shortLabel: 'Research',
-    title: 'Research Interests',
-    lede: 'Research Interests',
-  },
-  {
     path: '/publications',
     label: 'Publications',
     shortLabel: 'Publications',
