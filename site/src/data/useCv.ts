@@ -36,7 +36,6 @@ export function useCv(): CvState {
               `解析器升级后请同步更新 src/data/types.ts。`,
           )
         }
-        document.title = `${data.profile.name.display} — Curriculum Vitae`
         setState({ status: 'ready', data })
       })
       .catch((err: unknown) => {

@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { useCvData } from '../data/CvProvider'
 import { useReveal } from '../hooks/useReveal'
 import DataBoundary from '../components/ui/DataBoundary'
@@ -19,6 +20,12 @@ import ContactSection from '../components/sections/ContactSection'
 export default function HomePage() {
   const state = useCvData()
   useReveal(state.status === 'ready')
+
+  // 首页自己的标签标题；内页由 PageShell 负责，互不覆盖
+  useEffect(() => {
+    if (state.status !== 'ready') return
+    document.title = `${state.data.profile.name.display} — Curriculum Vitae`
+  }, [state])
 
   return (
     <main id="main">

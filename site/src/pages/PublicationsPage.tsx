@@ -4,7 +4,7 @@ import PageShell from '../components/layout/PageShell'
 import DataBoundary from '../components/ui/DataBoundary'
 import FilterBar from '../components/publications/FilterBar'
 import PublicationList from '../components/publications/PublicationList'
-import Pagination from '../components/publications/Pagination'
+import Pagination from '../components/ui/Pagination'
 import type { CvDocument } from '../data/types'
 import { getPublications } from '../data/selectors'
 import {

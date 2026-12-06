@@ -1292,3 +1292,239 @@
   padding: 0 4px;
   color: var(--faint);
 }
+
+/* ═══════════ 原文栏目（Teaching / Activities / Awards / Funding / Patents）═══════════ */
+.raw-page {
+  max-width: 46rem;
+}
+
+.raw-section + .raw-section {
+  margin-top: 58px;
+}
+
+.raw-count {
+  margin: 0 0 14px;
+  color: var(--faint);
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.raw-count--end {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.raw-lead {
+  margin-bottom: 16px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* 课程 */
+.course-list {
+  list-style: none;
+}
+
+.course {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.course:last-child {
+  border-bottom: 0;
+}
+
+.course__code {
+  flex: 0 0 auto;
+  padding: 2px 8px;
+  border: 1px solid rgb(130 39 47 / 14%);
+  border-radius: 6px;
+  background: var(--wine-soft);
+  color: var(--wine);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+
+.course__name {
+  font-weight: 500;
+}
+
+/* 长列表 */
+.raw-list {
+  list-style: none;
+}
+
+.raw-item {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 15.5px;
+  line-height: 1.65;
+}
+
+.raw-item:last-child {
+  border-bottom: 0;
+}
+
+.raw-item.is-child {
+  padding-left: 1.25rem;
+  color: var(--muted);
+}
+
+.raw-more {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+/* 学生 */
+.student-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.student-group__title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+.student-group__count {
+  padding: 1px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--warm);
+  color: var(--faint);
+  font-size: 10.5px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.student-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 26px;
+  list-style: none;
+  color: var(--muted);
+  font-size: 14.5px;
+}
+
+/* 专利 */
+.patent-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.patent {
+  display: flex;
+  gap: 14px;
+  padding: 24px 24px 24px 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.patent__num {
+  flex: 0 0 auto;
+  color: var(--gold);
+  font-family: var(--font-serif);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+}
+
+.patent__text {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+
+.patent__no {
+  border: 0;
+  background: var(--wine-soft);
+  color: var(--wine);
+  font-size: 12.5px;
+  padding: 1px 6px;
+  border-radius: 5px;
+}
+
+/* CV 页 */
+.cv-page {
+  max-width: 42rem;
+}
+
+.cv-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 26px;
+  margin-top: 34px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.cv-meta dt {
+  color: var(--faint);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.cv-meta dd {
+  margin: 4px 0 0;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .patent-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .student-list {
+    grid-template-columns: 1fr;
+  }
+
+  .cv-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .raw-item {
+    font-size: 15px;
+  }
+}
+
+/* 校友：与在读学生分开，单列排（条目带"现在在某处"的长句） */
+.student-group--alumni {
+  margin-top: 36px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+
+.student-group__note {
+  color: var(--faint);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.alumni-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  list-style: none;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}

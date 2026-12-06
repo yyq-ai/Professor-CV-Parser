@@ -8,16 +8,40 @@ export default function CvPage() {
     <PageShell title="Curriculum Vitae" lede="The original document this site is generated from">
       <DataBoundary>
         {(cv) => (
-          <div>
+          <div className="cv-page">
             <p className="prose">
-              Source: <code>{cv.source.pdf.file}</code> · {cv.source.pdf.pages} pages · sha256{' '}
-              <code>{cv.source.pdf.sha256.slice(0, 12)}…</code>
+              Everything on this site is parsed from the PDF below. Where the original document
+              lists something, this site shows it; where it does not, nothing is invented.
             </p>
+
             <p>
               <a className="button" href={pdfHref} target="_blank" rel="noopener noreferrer">
                 Download PDF
               </a>
             </p>
+
+            <dl className="cv-meta">
+              <div>
+                <dt>Source file</dt>
+                <dd>
+                  <code>{cv.source.pdf.file}</code>
+                </dd>
+              </div>
+              <div>
+                <dt>Pages</dt>
+                <dd>{cv.source.pdf.pages}</dd>
+              </div>
+              <div>
+                <dt>Parsed entries</dt>
+                <dd>{cv.stats.items}</dd>
+              </div>
+              <div>
+                <dt>SHA-256</dt>
+                <dd>
+                  <code>{cv.source.pdf.sha256.slice(0, 16)}…</code>
+                </dd>
+              </div>
+            </dl>
           </div>
         )}
       </DataBoundary>
