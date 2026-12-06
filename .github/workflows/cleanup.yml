@@ -1,0 +1,25 @@
+name: Cleanup strays
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove misplaced copies
+        run: |
+          rm -rf site/site site/cvparser site/docs site/output
+          git config user.name "cleanup-bot"
+          git config user.email "cleanup@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "没有需要删除的文件"
+          else
+            git commit -m "chore: 删除误传到 site/ 下的 53 个副本"
+            git push
+          fi
