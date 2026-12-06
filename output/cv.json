@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-05T10:40:58+08:00",
+  "generated_at": "2026-12-06T17:28:14+08:00",
   "source": {
     "pdf": {
       "file": "input/cv_20261031.pdf",
@@ -1005,11 +1005,10 @@
           "order": 1,
           "group": "edited_book",
           "review": {
-            "status": "inferred",
-            "reasons": [
-              "title_inferred_from_eds"
-            ],
-            "evidence": "(Eds) 之后原文：Neural Information Processing, Springer Lecture Notes in Computer Science, vols. 11301-11307, Proceedings of the 25th International Conference on Neural Information Processing (ICONIP 2018), Siem Reap, Cambodia, December 13-16, 2018."
+            "status": "ok",
+            "reasons": [],
+            "evidence": "(Eds) 之后原文：Neural Information Processing, Springer Lecture Notes in Computer Science, vols. 11301-11307, Proceedings of the 25th International Conference on Neural Information Processing (ICONIP 2018), Siem Reap, Cambodia, December 13-16, 2018.",
+            "confirmed": true
           },
           "source": {
             "pages": [
@@ -1064,11 +1063,10 @@
           "order": 2,
           "group": "edited_book",
           "review": {
-            "status": "inferred",
-            "reasons": [
-              "title_inferred_from_eds"
-            ],
-            "evidence": "(Eds) 之后原文：Advances in Neural Networks, Springer Lecture Notes in Computer Science, vol. 9719, Proceedings of the 13th International Symposium on Neural Networks (ISNN 2016), St. Petersburg, Russia, July 6-8, 2016."
+            "status": "ok",
+            "reasons": [],
+            "evidence": "(Eds) 之后原文：Advances in Neural Networks, Springer Lecture Notes in Computer Science, vol. 9719, Proceedings of the 13th International Symposium on Neural Networks (ISNN 2016), St. Petersburg, Russia, July 6-8, 2016.",
+            "confirmed": true
           },
           "source": {
             "pages": [
@@ -25681,9 +25679,9 @@
     "raw_sections": 7,
     "raw_blocks": 408,
     "review": {
-      "ok": 338,
+      "ok": 340,
       "partial": 0,
-      "inferred": 2
+      "inferred": 0
     }
   }
 }

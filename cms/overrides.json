@@ -1,4 +1,11 @@
 {
   "schema": 1,
-  "overrides": {}
+  "overrides": {
+    "pub:2018:neural-information-processing": {
+      "confirm": true
+    },
+    "pub:2016:advances-in-neural-networks": {
+      "confirm": true
+    }
+  }
 }
