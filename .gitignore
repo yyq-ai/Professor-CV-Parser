@@ -1,0 +1,16 @@
+.venv/
+.pip-cache/
+__pycache__/
+*.pyc
+.tools/
+node_modules/
+site/dist/
+site/public/data/cv.json
+site/public/files/cv.pdf
+output/01_raw.json
+output/02_sections.json
+output/03_items.json
+output/*.txt
+.tmp/
+tmp*/
+mk_0700/
