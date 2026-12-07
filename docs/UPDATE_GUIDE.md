@@ -177,3 +177,85 @@ Pages CMS → cms/edits.json（列表）
 ```
 
 `cms/overrides.json` 仍然保留，给脚本或手工维护用；两者会合并，`edits.json` 优先。
+
+---
+
+# 新增内容（不是修改）
+
+有两种方式，优先用第一种。
+
+## 方式一：更新 PDF（推荐）
+
+PDF 是唯一的内容来源。新增论文、职位、学生、专利，都应该走这条路：
+
+```bash
+# 1. 新 PDF 放进 input/
+cp <新文件>.pdf input/
+
+# 2. 改 profiles/long-cheng.json 里的 pdf 字段
+#    "pdf": "input/<新文件名>.pdf"
+
+# 3. 重新解析（约 1 秒）
+.venv/Scripts/python.exe -m cvparser.cli build
+
+# 4. 检查有没有待确认条目
+cat output/review_needed.json
+
+# 5. 本地预览
+cd site && npm run sync:data && npm run build
+npx vite preview --port 4175
+
+# 6. 上传变化的文件到 GitHub：
+#    output/cv.json、output/id_registry.json、output/*.json（报告）
+#    如果改了画线/栏目配置，还要传 profiles/long-cheng.json
+```
+
+上传后 Actions 自动重建，1–2 分钟线上生效。
+
+**为什么解析器不在 GitHub 上跑**：它依赖 PyMuPDF 和本地 Python 环境，
+放进 CI 会增加构建失败面。所以解析在本地做，CI 只负责构建站点。
+
+## 方式二：手动新增（临时补录）
+
+用于"论文刚录用、PDF 还没更新"这类窗口期。文件是 `cms/additions.json`，
+也可以在 Pages CMS 的「手动新增」里填表单。
+
+支持两种：
+
+```jsonc
+{
+  "publications": [
+    {
+      "group": "journal",          // journal/conference/chinese_journal/editorial/edited_book/book_chapter
+      "year": 2026,
+      "title": "论文标题",
+      "authors": "Alice Zhang, Long Cheng",
+      "venue": "IEEE Transactions on Robotics",
+      "volume": "", "issue": "", "pages": "", "doi": "",
+      "note": "accepted"
+    }
+  ],
+  "text": [
+    { "section": "professional_activities", "value": "要补的一行文字" }
+  ]
+}
+```
+
+规则：
+
+| 项 | 说明 |
+|---|---|
+| uid / id | 自动分配为 `manual:0001` / `pub:manual-1`，一眼能看出不是解析出来的 |
+| 原文链接 | 没有 `source.pages`，页面上不会出现"查看原文" |
+| 复核标记 | `review.reasons` 带 `manual_entry`，可以筛出来 |
+| 缺字段 | 标题、期刊、年份三者缺一，整条跳过（宁可少一条也不污染数据） |
+| 排序 | 论文按年份排序，手工条目会自然排进去 |
+| 后续 | **下一版 PDF 更新后，记得把手工条目删掉**，否则会出现重复 |
+
+## 两种方式怎么选
+
+| 场景 | 用哪个 |
+|---|---|
+| 导师能更新 CV | 方式一 |
+| 只是临展示一条 accepted 论文 | 方式二，并在下版 PDF 里补上 |
+| 想改已有条目的文字 | 都不用，用「内容修改」（edits.json） |

@@ -29,6 +29,7 @@ export default function EntriesPage() {
 
 function EntriesBody({ cv }: { cv: CvDocument }) {
   const [query, setQuery] = useState('')
+  const [active, setActive] = useState<string[]>([]) // 空 = 全部栏目
   const [page, setPage] = useState(1)
   const [copied, setCopied] = useState<string | null>(null)
 
@@ -39,8 +40,9 @@ function EntriesBody({ cv }: { cv: CvDocument }) {
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase()
-    if (!q) return items
-    return items.filter(({ item }) => {
+    return items.filter(({ collection, item }) => {
+      if (active.length && !active.includes(collection)) return false
+      if (!q) return true
       const d = item.data as Record<string, unknown>
       const text = [
         item.id,
@@ -57,7 +59,18 @@ function EntriesBody({ cv }: { cv: CvDocument }) {
         .toLowerCase()
       return text.includes(q)
     })
-  }, [items, query])
+  }, [items, query, active])
+
+  const collectionCounts = useMemo(() => {
+    const map = new Map<string, number>()
+    for (const { collection } of items) map.set(collection, (map.get(collection) ?? 0) + 1)
+    return map
+  }, [items])
+
+  const toggle = (key: string) => {
+    setActive((prev) => (prev.includes(key) ? prev.filter((k) => k !== key) : [...prev, key]))
+    setPage(1)
+  }
 
   const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE))
   const safePage = Math.min(page, pageCount)
@@ -88,6 +101,32 @@ function EntriesBody({ cv }: { cv: CvDocument }) {
           }}
         />
         <span className="raw-count">{filtered.length} 条</span>
+      </div>
+
+      <div className="filters__chips">
+        <button
+          type="button"
+          className={`chip${active.length === 0 ? ' is-active' : ''}`}
+          aria-pressed={active.length === 0}
+          onClick={() => {
+            setActive([])
+            setPage(1)
+          }}
+        >
+          全部<span className="chip__count">{items.length}</span>
+        </button>
+        {cv.collections.map((c) => (
+          <button
+            key={c.key}
+            type="button"
+            className={`chip${active.includes(c.key) ? ' is-active' : ''}`}
+            aria-pressed={active.includes(c.key)}
+            onClick={() => toggle(c.key)}
+          >
+            {c.title}
+            <span className="chip__count">{collectionCounts.get(c.key) ?? 0}</span>
+          </button>
+        ))}
       </div>
 
       <ul className="entry-list">

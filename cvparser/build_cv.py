@@ -18,7 +18,7 @@ import hashlib
 import re
 from datetime import datetime
 
-from . import ids, overrides as overrides_mod
+from . import additions as additions_mod, config as config_mod, ids, overrides as overrides_mod
 
 SCHEMA_VERSION = "1.2.0"
 
@@ -91,6 +91,10 @@ def build(sections_doc: dict, items_doc: dict, registry: ids.IdRegistry,
             raw_sections.append(_raw_section(section, order))
             continue
         collections.append(collection)
+
+    # 手工新增（cms/additions.json）：在覆盖层之前合并，
+    # 这样手工条目同样能被 edits/overrides 修改或隐藏。
+    _apply_additions(collections, raw_sections)
 
     # profile 的 title / affiliations 从 Work 推断（保留来源与置信度，覆盖层优先）
     profile = _infer_profile_from_work(profile, collections)
@@ -526,6 +530,31 @@ def _education_collection(section: dict, records: list[dict],
         "item_count": len(items),
         "items": items,
     }
+
+
+def _apply_additions(collections: list[dict], raw_sections: list[dict]) -> None:
+    """把 cms/additions.json 的内容追加到栏目里。
+
+    只做两件事：新增论文、给原文栏目补一行文字。
+    追加后 item_count / block_count 同步更新，统计才不会对不上。
+    """
+    doc = additions_mod.load(config_mod.ADDITIONS_JSON)
+    if not doc.get("publications") and not doc.get("text"):
+        return
+
+    publications = next((c for c in collections if c["key"] == "publications"), None)
+    if publications is not None:
+        extra_items = additions_mod.publications(doc, start_order=len(publications["items"]) + 1)
+        if extra_items:
+            publications["items"].extend(extra_items)
+            publications["item_count"] = len(publications["items"])
+
+    grouped = additions_mod.raw_blocks(doc)
+    for section in raw_sections:
+        extra_blocks = grouped.get(section["key"])
+        if extra_blocks:
+            section["blocks"].extend(extra_blocks)
+            section["block_count"] = len(section["blocks"])
 
 
 def _raw_section(section: dict, order: int) -> dict:

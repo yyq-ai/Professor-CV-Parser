@@ -89,6 +89,8 @@ ID_REGISTRY = OUTPUT_DIR / "id_registry.json"
 OVERRIDES_JSON = PROJECT_ROOT / "cms" / "overrides.json"
 # Pages CMS 的表单产物（列表结构），构建时转成覆盖表再合并
 EDITS_JSON = PROJECT_ROOT / "cms" / "edits.json"
+# 手工新增的条目（论文/文字），构建时追加到对应栏目
+ADDITIONS_JSON = PROJECT_ROOT / "cms" / "additions.json"
 
 # Phase 4 收尾：解析报告与待确认清单（与校验报告分工）
 PARSE_REPORT = OUTPUT_DIR / "parse_report.json"
