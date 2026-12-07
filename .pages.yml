@@ -1,0 +1,62 @@
+content:
+  - name: edits
+    label: 内容修改
+    description: 每一行代表对某一条内容的修改。uid 从网站「条目索引」页复制。
+    type: file
+    path: cms/edits.json
+    format: json
+    fields:
+      - name: edits
+        label: 修改清单
+        type: object
+        list: true
+        fields:
+          - name: uid
+            label: 条目 uid
+            type: string
+            required: true
+            description: 形如 pub:0042 / work:0001。在网站「条目索引」页搜索后复制。
+
+          - name: title
+            label: 标题
+            type: text
+            description: 只对论文有效。留空表示不修改。
+
+          - name: venue
+            label: 期刊 / 会议
+            type: string
+            description: 只对论文有效。留空表示不修改。
+
+          - name: volume
+            label: 卷
+            type: string
+
+          - name: issue
+            label: 期
+            type: string
+
+          - name: pages
+            label: 页码
+            type: string
+
+          - name: year
+            label: 年份
+            type: string
+            description: 四位数字，留空表示不修改。
+
+          - name: note
+            label: 备注
+            type: text
+            description: 例如 in press、Best Paper Award。留空表示不修改。
+
+          - name: hidden
+            label: 隐藏这一条
+            type: boolean
+            default: false
+            description: 不删除数据，只是不显示在网站上；取消勾选即可恢复。
+
+          - name: confirm
+            label: 确认无误
+            type: boolean
+            default: false
+            description: 用于确认解析器推断出来的内容（待确认清单里的条目）。
