@@ -21,8 +21,11 @@ async function render(path) {
     runScripts: 'dangerously',
     pretendToBeVisual: true,
     beforeParse(window) {
-      window.fetch = (input, init) =>
-        globalThis.fetch(typeof input === 'string' ? new URL(input, url).href : input, init)
+      window.fetch = (input, init = {}) => {
+        const { signal, ...rest } = init ?? {}
+        void signal
+        return globalThis.fetch(typeof input === 'string' ? new URL(input, url).href : input, rest)
+      }
     },
   })
   dom.window.eval(js)

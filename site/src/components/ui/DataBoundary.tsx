@@ -23,8 +23,8 @@ export default function DataBoundary({ children }: { children: (cv: CvDocument) 
         <strong>Could not load cv.json</strong>
         <p>{state.message}</p>
         <p className="state__hint">
-          Run <code>npm run sync:data</code> to copy <code>output/cv.json</code> into{' '}
-          <code>public/data/</code>, then reload.
+          Data source: <code>{state.sourceId}</code>. Run <code>npm run sync:data</code> to copy{' '}
+          <code>output/cv.json</code> into <code>public/data/</code>, then reload.
         </p>
       </div>
     )

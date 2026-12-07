@@ -48,10 +48,14 @@ const dom = new JSDOM(html, {
   virtualConsole,
   beforeParse(window) {
     // jsdom 不自带 fetch，转发到 Node 的全局 fetch。
-    // 注意：浏览器里相对路径是合法的，Node 的 fetch 只认绝对 URL，所以这里补一层解析。
-    window.fetch = (input, init) => {
+    // 注意两点：
+    //  1. 浏览器里相对路径合法，Node 的 fetch 只认绝对 URL，这里补一层解析；
+    //  2. jsdom 的 AbortSignal 和 Node 的不是同一个 realm，直接透传会报错，丢掉即可。
+    window.fetch = (input, init = {}) => {
+      const { signal, ...rest } = init ?? {}
+      void signal
       const url = typeof input === 'string' ? new URL(input, target).href : input
-      return globalThis.fetch(url, init)
+      return globalThis.fetch(url, rest)
     }
   },
 })
