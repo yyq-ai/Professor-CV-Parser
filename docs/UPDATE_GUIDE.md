@@ -259,3 +259,77 @@ npx vite preview --port 4175
 | 导师能更新 CV | 方式一 |
 | 只是临展示一条 accepted 论文 | 方式二，并在下版 PDF 里补上 |
 | 想改已有条目的文字 | 都不用，用「内容修改」（edits.json） |
+
+---
+
+# 批量导入（PDF 清单 → 表格 → 审核 → 上线）
+
+导师一次给来 **几十条**新内容（比如近五年论文清单 PDF），不要逐条手填。
+走这条路：**解析器先出表，人只做审核**。
+
+## 第一步：PDF 转表格
+
+```bash
+python -m cvparser.cli parse-pdf-table input/新论文清单.pdf -o output/new-entries.csv
+```
+
+输出一个 CSV（Excel 可直接打开），列是：
+
+```
+group, year, title, authors, venue, volume, issue, pages, doi, note, status
+```
+
+- 编号开头的行会被当成新条目；**编号之前的封面/前言会被丢掉**
+- 解析器尽力拆出"作者 / 标题 / 期刊 / 年份"，拆不出的留空
+- 命令行会提示有多少条缺关键字段
+
+## 第二步：在 Excel 里审核
+
+- 补全空字段、删掉不要的行、改错的标题
+- 保存时选 **CSV UTF-8**
+
+> 这一步就是"人工审核"：**没经过这步的条目不会上线。**
+
+## 第三步：导入（默认草稿）
+
+```bash
+python -m cvparser.cli import-csv output/new-entries.csv
+```
+
+它会：
+
+- 校验每行（缺标题/期刊/年份的跳过并报行号）
+- **和已有数据去重**（按"年份 + 标题"对比 `cv.json` 和已有 additions）
+- 追加到 `cms/additions.json`，状态记为 `draft`
+
+此时 `build` 会提示"有 N 条未审核，已跳过"，网站上**不会出现**。
+
+## 第四步：审核通过后才上线
+
+```bash
+python -m cvparser.cli approve-additions   # draft → approved
+python -m cvparser.cli build               # 这次才会合并进 cv.json
+cd site && npm run sync:data && npm run build
+```
+
+然后照常上传变化的文件。
+
+## 流程总览
+
+```
+新论文清单.pdf
+   ↓ parse-pdf-table
+output/new-entries.csv     ← 人工在 Excel 里改
+   ↓ import-csv
+cms/additions.json (draft) ← 构建时被跳过
+   ↓ approve-additions
+cms/additions.json (approved)
+   ↓ build → sync-data → 上传
+网站上出现
+```
+
+## 注意
+
+- **`parse-pdf-table` 最好喂"专门的清单 PDF"**。如果直接喂整份 CV，它会把编号开头的其他栏目（比如专利）也当成论文——整份 CV 请走正常的 `build`
+- 导入的条目 uid 是 `manual:0001` 这种，和解析出来的条目一眼能区分
+- 下一版 PDF 里出现同一条后，记得把 additions 里那条删掉，否则会重复

@@ -542,6 +542,10 @@ def _apply_additions(collections: list[dict], raw_sections: list[dict]) -> None:
     if not doc.get("publications") and not doc.get("text"):
         return
 
+    drafts = additions_mod.count_drafts(doc)
+    if drafts:
+        print(f"[提示] cms/additions.json 有 {drafts} 条未审核（draft），已跳过")
+
     publications = next((c for c in collections if c["key"] == "publications"), None)
     if publications is not None:
         extra_items = additions_mod.publications(doc, start_order=len(publications["items"]) + 1)

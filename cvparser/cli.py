@@ -36,6 +36,8 @@ _preset_profile_from_argv()
 
 from . import items as items_builder
 from . import (
+    additions as additions_mod,
+    bulk as bulk_mod,
     build_cv,
     ids as cv_ids,
     jsonio,
@@ -49,6 +51,8 @@ from . import (
     verify,
 )
 from .config import (
+    PROJECT_ROOT,
+    SELF_NAME,
     CV_JSON,
     CV_REPORT,
     ITEMS_TXT,
@@ -62,6 +66,7 @@ from .config import (
     INPUT_PDF,
     ITEMS_JSON,
     ITEMS_TXT,
+    ADDITIONS_JSON,
     EDITS_JSON,
     OVERRIDES_JSON,
     RAW_JSON,
@@ -180,6 +185,27 @@ def build_parser() -> argparse.ArgumentParser:
     # ---- 一键构建（Phase 4 收尾）----
     build = sub.add_parser("build", help="一条命令跑完 extract → sections → items → cv", parents=[common])
     build.add_argument("pdf", nargs="?", default=str(INPUT_PDF), help="输入 PDF 路径")
+
+    # ---- 批量导入 ----
+    ppt = sub.add_parser("parse-pdf-table",
+                         help="把一份清单型 PDF 转成可编辑的 CSV 草稿", parents=[common])
+    ppt.add_argument("pdf", help="要解析的 PDF（例如新论文清单）")
+    ppt.add_argument("-o", "--out", default=str(PROJECT_ROOT / "output" / "new-entries.csv"),
+                     help="输出的 CSV 路径")
+
+    imp = sub.add_parser("import-csv",
+                         help="把 CSV 合并进 cms/additions.json（默认标记为 draft）",
+                         parents=[common])
+    imp.add_argument("csv", help="CSV 路径")
+    imp.add_argument("--approve", action="store_true",
+                     help="跳过审核，直接标记为已审核（不建议）")
+    imp.add_argument("--additions", default=str(ADDITIONS_JSON), help="additions.json 路径")
+    imp.add_argument("--cv", default=str(CV_JSON), help="用于去重的 cv.json 路径")
+
+    appr = sub.add_parser("approve-additions",
+                          help="把 additions 里的 draft 全部标记为已审核", parents=[common])
+    appr.add_argument("--additions", default=str(ADDITIONS_JSON), help="additions.json 路径")
+
     return parser
 
 
@@ -205,6 +231,12 @@ def main(argv: list[str] | None = None) -> int:
         return _cmd_cv(args)
     if args.command == "build":
         return _cmd_build(args)
+    if args.command == "parse-pdf-table":
+        return _cmd_parse_pdf_table(args)
+    if args.command == "import-csv":
+        return _cmd_import_csv(args)
+    if args.command == "approve-additions":
+        return _cmd_approve_additions(args)
 
     parser.print_help()
     return 2
@@ -762,6 +794,56 @@ def _flat_text(data: dict) -> str:
                 )
     return "\n".join(out) + "\n"
 
+
+# ---------------- 批量导入 ----------------
+
+def _cmd_parse_pdf_table(args: argparse.Namespace) -> int:
+    """PDF → CSV 草稿。解析器先出表，人只需要审核和补全。"""
+    rows = bulk_mod.pdf_to_rows(args.pdf, self_name=SELF_NAME)
+    path = bulk_mod.write_csv(rows, args.out)
+    missing = sum(1 for r in rows if r["_warnings"])
+    print(f"[ok] {len(rows)} 条 → {path}")
+    if missing:
+        print(f"  其中 {missing} 条缺关键字段（标题/期刊/年份），请在 CSV 里补全或删掉")
+    print("  下一步：在 Excel 里核对这张表，然后 import-csv")
+    return 0
+
+
+def _cmd_import_csv(args: argparse.Namespace) -> int:
+    """CSV → additions.json。默认标记为 draft，构建时不会上线。"""
+    rows = bulk_mod.read_csv(args.csv)
+    doc = additions_mod.load(args.additions)
+    skip = bulk_mod.existing_keys(args.cv)
+
+    new_doc, report = bulk_mod.merge_rows(
+        rows, doc, skip_keys=skip, approve=args.approve
+    )
+
+    path = Path(args.additions)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(new_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    print(f"[ok] 新增 {report['added']} 条｜已存在跳过 {report['duplicate']} 条｜有问题 {len(report['invalid'])} 条")
+    for bad in report["invalid"][:10]:
+        print(f"   第 {bad['row']} 行：{bad['reason']}")
+    if not args.approve and report["added"]:
+        print("  这些条目是 draft，审核后运行 approve-additions 才会出现在网站上")
+    return 0
+
+
+def _cmd_approve_additions(args: argparse.Namespace) -> int:
+    """人工审核通过：把 draft 改成 approved。"""
+    doc = additions_mod.load(args.additions)
+    count = 0
+    for row in doc.get("publications") or []:
+        if row.get("status") == "draft":
+            row["status"] = "approved"
+            count += 1
+
+    path = Path(args.additions)
+    path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"[ok] {count} 条已标记为已审核")
+    return 0
 
 if __name__ == "__main__":
     raise SystemExit(main())

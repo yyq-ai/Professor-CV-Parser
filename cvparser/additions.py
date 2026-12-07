@@ -58,11 +58,21 @@ def _clean(value) -> str | None:
     return text or None
 
 
-def publications(doc: dict, start_order: int = 1) -> list[dict]:
-    """把 additions.publications 转成 cv.json 的 publication item 列表。"""
+def count_drafts(doc: dict) -> int:
+    """还没审核通过的条目数（导入的默认是 draft，构建时不会出现在网站上）。"""
+    return sum(1 for r in (doc.get("publications") or []) if r.get("status") == "draft")
+
+
+def publications(doc: dict, start_order: int = 1, *, include_drafts: bool = False) -> list[dict]:
+    """把 additions.publications 转成 cv.json 的 publication item 列表。
+
+    status == "draft" 的条目默认跳过 —— 这是"导入后必须人工审核"的闸门。
+    """
     items: list[dict] = []
 
     for index, row in enumerate(doc.get("publications") or [], start=1):
+        if not include_drafts and row.get("status") == "draft":
+            continue
         title = _clean(row.get("title"))
         venue = _clean(row.get("venue"))
         year_raw = _clean(row.get("year"))
