@@ -60,3 +60,65 @@ content:
             type: boolean
             default: false
             description: 用于确认解析器推断出来的内容（待确认清单里的条目）。
+ - name: additions
+    label: 手动新增
+    description: 用于补 PDF 里还没有的内容。新增条目会标注为手工添加，不显示"查看原文"。
+    type: file
+    path: cms/additions.json
+    format: json
+    fields:
+      - name: publications
+        label: 新增论文
+        type: object
+        list: true
+        fields:
+          - name: group
+            label: 类型
+            type: select
+            options:
+              values: [journal, conference, chinese_journal, editorial, edited_book, book_chapter]
+          - name: year
+            label: 年份
+            type: string
+            required: true
+          - name: title
+            label: 标题
+            type: text
+            required: true
+          - name: authors
+            label: 作者（逗号分隔）
+            type: string
+          - name: venue
+            label: 期刊 / 会议
+            type: string
+            required: true
+          - name: volume
+            label: 卷
+            type: string
+          - name: issue
+            label: 期
+            type: string
+          - name: pages
+            label: 页码
+            type: string
+          - name: doi
+            label: DOI
+            type: string
+          - name: note
+            label: 备注
+            type: text
+
+      - name: text
+        label: 新增文字条目
+        type: object
+        list: true
+        fields:
+          - name: section
+            label: 栏目
+            type: select
+            options:
+              values: [professional_activities, projects, teaching, awards, students, patents, references]
+          - name: value
+            label: 文字内容
+            type: text
+            required: true
