@@ -12,6 +12,7 @@ import AwardsPage from './pages/AwardsPage'
 import PatentsPage from './pages/PatentsPage'
 import FundingPage from './pages/FundingPage'
 import CvPage from './pages/CvPage'
+import EntriesPage from './pages/EntriesPage'
 import NotFoundPage from './pages/NotFoundPage'
 
 export default function App() {
@@ -33,6 +34,8 @@ export default function App() {
           <Route path="/patents" element={<PatentsPage />} />
           <Route path="/funding" element={<FundingPage />} />
           <Route path="/cv" element={<CvPage />} />
+          {/* 条目索引：给 Pages CMS 查 uid 用，不进导航 */}
+          <Route path="/entries" element={<EntriesPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </ErrorBoundary>

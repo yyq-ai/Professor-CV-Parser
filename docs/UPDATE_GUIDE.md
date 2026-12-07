@@ -127,3 +127,53 @@ site/src/**                     ← 如果改了页面代码
 | 内容没更新 | 只传了 `site/`，没传 `output/cv.json` | 补传数据文件 |
 | 页脚日期没变 | 新 PDF 的页脚日期没被解析到 | 检查新 PDF 页脚是否有 `Last update:`，以及 `profile.meta.last_updated` |
 | 某条论文标题不对 | 解析器推断错误 | 在 `cms/overrides.json` 里用 `set` 覆盖 `data.title` |
+
+---
+
+# 附录：用后台修改内容（Pages CMS）
+
+> 后台是**独立网站** <https://app.pagescms.org>，不在本站里，也不需要自己部署服务器。
+
+## 首次配置（只需一次）
+
+1. 用 GitHub 账号登录 <https://app.pagescms.org>
+2. 安装它的 GitHub App，授权 `Professor-CV-Parser` 仓库
+3. 选中该仓库，它会自动读取根目录的 `.pages.yml`
+4. 左侧出现「内容修改」一个区域
+
+## 日常修改流程
+
+```
+1. 打开网站 → /entries（条目索引）→ 搜索要改的那条 → 复制 uid（如 pub:0042）
+2. 打开 app.pagescms.org → 内容修改 → 新增一行
+3. 填 uid，再填要改的字段（留空的字段不会改动原文）
+4. 保存 → Pages CMS 自动提交到 GitHub
+5. Actions 重新构建，1–2 分钟后线上生效
+```
+
+## 能改什么
+
+| 字段 | 说明 |
+|---|---|
+| `uid` | 必填，从 /entries 复制 |
+| `title` / `venue` / `volume` / `issue` / `pages` / `year` / `note` | 留空 = 不修改 |
+| `hidden` | 勾上 = 网站上不显示（数据仍在，取消勾选即恢复） |
+| `confirm` | 确认解析器推断出来的内容 |
+
+## 不能改什么
+
+- **不能新增条目**：条目来自 PDF 解析，新增会和原文对不上
+- **不能改作者顺序、条目顺序、id**：会破坏 CV 原序和链接锚点
+- **不能改未结构化栏目的文字**：那些栏目是原文直出，要改就改 PDF
+
+## 数据怎么走
+
+```
+Pages CMS → cms/edits.json（列表）
+                ↓ 构建时
+         cvparser 转成覆盖表（按 uid）
+                ↓
+         cv.json（合并后的最终数据）
+```
+
+`cms/overrides.json` 仍然保留，给脚本或手工维护用；两者会合并，`edits.json` 优先。

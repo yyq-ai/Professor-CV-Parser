@@ -1,0 +1,85 @@
+{
+  "id": "long-cheng",
+  "label": "Long Cheng — UCAS",
+  "pdf": "input/cv_20261031.pdf",
+  "self_name": "Long Cheng",
+  "output_dir": "output",
+
+  "layout": {
+    "header_min_size": 15.0,
+    "document_title_min_size": 20.0,
+    "header_color": "#701112",
+    "subsection_max_len": 60,
+    "footer_prefix": "Last update:"
+  },
+
+  "sections": {
+    "expected": [
+      ["Basic Information", "basic_info"],
+      ["Work Experience", "work"],
+      ["Educational Background", "education"],
+      ["Research Interests", "research_interests"],
+      ["Professional Activities", "professional_activities"],
+      ["Funding & Project", "projects"],
+      ["Teaching", "teaching"],
+      ["Honors and Awards", "awards"],
+      ["Students", "students"],
+      ["Patents", "patents"],
+      ["Publications", "publications"],
+      ["References", "references"]
+    ],
+    "aliases": {
+      "researchprojects": "projects",
+      "teachingexperience": "teaching",
+      "awards": "awards",
+      "honors": "awards"
+    },
+    "item_rules": {
+      "publications": { "kind": "numbered", "require_sequence": true },
+      "patents": { "kind": "numbered", "require_sequence": false },
+      "basic_info": { "kind": "keyvalue" },
+      "work": { "kind": "bullet" },
+      "education": { "kind": "bullet" },
+      "research_interests": { "kind": "bullet" },
+      "professional_activities": { "kind": "bullet" },
+      "projects": { "kind": "bullet" },
+      "teaching": { "kind": "bullet" },
+      "awards": { "kind": "bullet" },
+      "students": { "kind": "bullet" },
+      "references": { "kind": "bullet" },
+      "default": { "kind": "bullet" }
+    }
+  },
+
+  "hyphen_decisions": {
+    "am|plification": "merge",
+    "series|parallel": "keep",
+    "meta|verse": "merge",
+    "light|based": "keep",
+    "au|toencoder": "merge",
+    "wa|ter": "merge",
+    "dactylopteridae|inspired": "keep",
+    "ma|chines": "merge",
+    "adjacent|frame": "keep",
+    "de|occlusion": "keep",
+    "diffeomor|phic": "merge",
+    "de|composition": "merge",
+    "turning|mechanism": "keep"
+  },
+
+  "hyphen_hints": {
+    "am|plification": ["merge", "断词：amplification（multi-stage optical amplification）"],
+    "series|parallel": ["keep", "复合词：series-parallel 是并列结构术语"],
+    "meta|verse": ["merge", "断词：metaverse（industrial metaverse）"],
+    "light|based": ["keep", "复合词：structured light-based"],
+    "au|toencoder": ["merge", "断词：autoencoder（adversarial autoencoder）"],
+    "wa|ter": ["merge", "断词：water（water polo ball）"],
+    "dactylopteridae|inspired": ["keep", "复合词：术语 + inspired"],
+    "ma|chines": ["merge", "断词：machines（hybrid machines）"],
+    "adjacent|frame": ["keep", "复合词：adjacent-frame guided"],
+    "de|occlusion": ["keep", "复合词：de-occlusion 是任务名（去遮挡）"],
+    "diffeomor|phic": ["merge", "断词：diffeomorphic（ODE-driven diffeomorphic mappings）"],
+    "de|composition": ["merge", "断词：decomposition（empirical mode decomposition）"],
+    "turning|mechanism": ["keep", "复合词：turning-mechanism"]
+  }
+}

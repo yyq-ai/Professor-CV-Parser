@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "by_fingerprint": {
     "doi:10.1016/j.fmre.2026.03.014": "pub:2026:magnetic-catheter-robot-with-dynamic-force",
     "doi:10.1016/j.xcrp.2026.103505": "pub:2026:user-in-the-loop-adaptive-mechanostimulation",
@@ -683,5 +683,2746 @@
     "work:2023:professor-institute-of-automation-chinese": "title:2023:professor-institute-of-automation-chinese-academy-of-sciences",
     "work:2025:adjunct-professor-institute-of-automation": "title:2025:adjunct-professor-institute-of-automation-chinese-academy-of-sciences",
     "work:2025:distinguished-professor-university-of-chinese": "title:2025:distinguished-professor-university-of-chinese-academy-of-sciences"
+  },
+  "uid_by_fingerprint": {
+    "doi:10.1016/j.fmre.2026.03.014": "pub:0018",
+    "doi:10.1016/j.xcrp.2026.103505": "pub:0016",
+    "doi:10.1109/mfi.2014.6997721": "pub:0282",
+    "doi:10.1109/tbme.2026": "pub:0022",
+    "doi:10.1109/tie.2026.3725371": "pub:0015",
+    "doi:10.1109/tii.2026.3749278": "pub:0011",
+    "doi:10.1109/tii.2026.3752162": "pub:0012",
+    "doi:10.1109/tim.2026.3736149": "pub:0014",
+    "doi:10.1109/tnsre.2026.3749654": "pub:0013",
+    "doi:10.2316/j.2021.206-0421": "pub:0113",
+    "doi:10.5772/53410": "pub:0171",
+    "tag:human-robot-interaction": "tag:0002",
+    "tag:intelligent-control": "tag:0004",
+    "tag:neural-networks": "tag:0005",
+    "tag:rehabilitation-robot": "tag:0001",
+    "tag:tactile-perception": "tag:0003",
+    "title:2000:bachelor-degree-nankai-university": "edu:0002",
+    "title:2004:ph-d-degree-institute-of-automation-chinese-academy-of-sciences": "edu:0001",
+    "title:2006:coordination-of-two-redundant-robots-using-a-dual-neural-network": "pub:0311",
+    "title:2006:motion-based-image-deblur-using-recurrent-neural-network-for-power-transmission-line-inspection-robot": "pub:0312",
+    "title:2006:relaxation-labeling-using-an-improved-hopfield-neural-network": "pub:0310",
+    "title:2007:a-recurrent-neural-network-for-hierarchical-control-of-interconnected-dynamic-systems": "pub:0195",
+    "title:2007:a-recurrent-neural-network-for-non-smooth-nonlinear-programming-problems": "pub:0309",
+    "title:2007:constrained-multi-variable-generalized-predictive-control-using-a-dual-neural-network": "pub:0196",
+    "title:2007:corridor-scene-classifying-methods-for-mobile-robot-based-on-multi-sonar-sensor-information-fusion": "pub:0197",
+    "title:2007:location-recognition-using-rpcl-based-on-reduced-visual-feature-sets": "pub:0313",
+    "title:2008:a-behavior-controller-for-mobile-robot-based-on-spiking-neural-networks": "pub:0194",
+    "title:2008:a-neutral-type-delayed-projection-neural-network-for-solving-nonlinear-variational-inequalities": "pub:0193",
+    "title:2008:a-simplified-recurrent-neural-network-for-solving-nonlinear-variational-inequalities": "pub:0306",
+    "title:2008:adaptive-dynamic-surface-control-of-a-class-of-uncertain-nonlinear-systems-in-pure-feedback-form-using-fuzzy": "pub:0304",
+    "title:2008:adaptive-neural-network-tracking-control-for-manipulators-with-uncertainties": "pub:0307",
+    "title:2008:adaptive-neural-network-tracking-control-of-manipulators-using-quaternion-feedback": "pub:0308",
+    "title:2008:decentralized-adaptive-consensus-control-for-multi-manipulator-system-with-uncertain-dynamics": "pub:0303",
+    "title:2008:decentralized-adaptive-leader-follower-control-of-multi-manipulator-system-with-uncertain-dynamics": "pub:0302",
+    "title:2008:multi-agent-based-adaptive-consensus-control-for-multiple-manipulators-with-kinematic-uncertainties": "pub:0305",
+    "title:2008:online-mapping-with-a-mobile-robot-in-dynamic-and-unknown-environments": "pub:0192",
+    "title:2009:a-delayed-projection-neural-network-for-solving-linear-variational-inequalities": "pub:0187",
+    "title:2009:a-simplified-neural-network-for-linear-matrix-inequality-problems": "pub:0189",
+    "title:2009:adaptive-control-of-an-electrically-driven-nonholonomic-mobile-robot-via-backstepping-and-fuzzy-approach": "pub:0188",
+    "title:2009:adaptive-neural-network-tracking-control-for-manipulators-with-uncertain-kinematics-dynamics-and-actuator-model": "pub:0186",
+    "title:2009:assistant-professor-institute-of-automation-chinese-academy-of-sciences": "work:0007",
+    "title:2009:decentralized-robust-adaptive-control-for-the-multiagent-system-consensus-problem-using-neural-networks": "pub:0190",
+    "title:2009:solving-convex-optimization-problems-using-recurrent-neural-networks-in-finite-time": "pub:0301",
+    "title:2009:solving-linear-variational-inequalities-by-projection-neural-network-with-time-varying-delays": "pub:0191",
+    "title:2010:adaptive-neural-network-control-of-a-5-dof-robot-manipulator": "pub:0299",
+    "title:2010:application-of-the-design-for-control-approach-to-hybrid-actuation-mechanical-systems": "pub:0298",
+    "title:2010:correlation-detection-with-firing-rate-estimation-based-on-temporal-coincidence-coding": "pub:0300",
+    "title:2010:distributed-adaptive-coordinated-control-of-multi-manipulator-systems-using-neural-networks": "pub:0003",
+    "title:2010:formation-control-and-switching-for-multiple-robots-in-uncertain-environments": "pub:0183",
+    "title:2010:multi-criteria-optimization-for-coordination-of-redundant-robots-using-a-dual-neural-network": "pub:0185",
+    "title:2010:neural-network-based-adaptive-leader-following-control-for-multi-agent-systems-with-uncertainties": "pub:0184",
+    "title:2010:post-doctoral-research-associate-northeastern-university": "work:0009",
+    "title:2010:post-doctoral-research-associate-university-of-saskatchewan": "work:0008",
+    "title:2011:a-socially-inspired-framework-for-human-state-inference-using-expert-opinion-integration": "pub:0177",
+    "title:2011:adaptive-neural-network-tracking-control-of-robot-manipulators-with-prescribed-performance": "pub:0178",
+    "title:2011:adaptive-tracking-control-of-hybrid-machines-a-closed-chain-five-bar-mechanism-case": "pub:0176",
+    "title:2011:application-of-the-redundant-servomotor-approach-to-design-of-path-generator-with-dynamic-performance-improvement": "pub:0179",
+    "title:2011:associate-professor-institute-of-automation-chinese-academy-of-sciences": "work:0006",
+    "title:2011:editorial-to-special-issue-neural-networks-for-biomedical-engineering-information-processing-modeling-and-control": "pub:0009",
+    "title:2011:image-information-extraction-based-on-spiking-neural-networks": "pub:0297",
+    "title:2011:multi-robot-formation-control-in-unknown-environments-based-on-intention-reasoning": "pub:0320",
+    "title:2011:necessary-and-sufficient-conditions-for-consensus-of-double-integrator-multi-agent-systems-with-measurement-noises": "pub:0180",
+    "title:2011:output-feedback-consensus-control-of-linear-multi-agent-systems-a-fixed-topology": "pub:0182",
+    "title:2011:recurrent-neural-network-for-non-smooth-convex-optimization-problems-with-application-to-the-identification-of-genetic": "pub:0181",
+    "title:2011:solving-a-modified-consensus-problem-of-linear-multi-agent-systems": "pub:0175",
+    "title:2012:a-sampled-data-based-average-consensus-protocol-for-double-integrator-multi-agent-systems-with-switching-topologies-and": "pub:0296",
+    "title:2012:a-simple-probabilistic-spiking-neuron-model-with-hebbian-learning-rules": "pub:0295",
+    "title:2012:integrated-design-of-machine-body-and-control-algorithm-for-improving-the-robustness-of-a-closed-chain-five-bar-machine": "pub:0174",
+    "title:2012:on-consensus-of-linear-multi-agent-systems-with-switching-topologies-a-dynamic-output-feedback-approach": "pub:0294",
+    "title:2012:swimming-locomotion-modeling-for-bio-mimetic-underwater-vehicle-with-two-undulating-long-fins": "pub:0173",
+    "title:2012:tracking-control-of-a-closed-chain-five-bar-robot-with-two-degrees-of-freedom-by-integration-of-approximation-based": "pub:0172",
+    "title:2013:an-enhanced-dual-finger-robotic-hand-for-catheter-manipulating-in-vascular-intervention-a-preliminary-study": "pub:0290",
+    "title:2013:an-inversion-based-model-predictive-control-with-an-integral-of-error-state-variable-for-piezoelectric-actuators": "pub:0170",
+    "title:2013:consensus-tracking-of-general-linear-multi-agent-systems-fast-sliding-mode-algorithms": "pub:0292",
+    "title:2013:containment-control-with-multiple-interacting-leaders-under-switching-topologies": "pub:0291",
+    "title:2013:necessary-and-sufficient-conditions-for-solving-the-leader-following-problem-of-multi-agent-systems-with-communication": "pub:0293",
+    "title:2013:neurocuberehab-a-pilot-study-for-eeg-classification-in-rehabilitation-practice-based-on-spiking-neural-networks": "pub:0289",
+    "title:2013:sampled-data-based-average-consensus-of-second-order-integral-multi-agent-systems-switching-topologies-and": "pub:0169",
+    "title:2013:visiting-scholar-university-of-california-at-riverside": "work:0010",
+    "title:2014:a-mean-square-consensus-protocol-for-linear-multi-agent-systems-with-communication-noises-and-fixed-topologies": "pub:0168",
+    "title:2014:containment-control-of-double-integrator-multi-agent-systems-with-aperiodic-sampling-a-small-gain-theorem-based-method": "pub:0287",
+    "title:2014:containment-control-of-general-linear-multi-agent-systems-with-multiple-dynamic-leaders-a-fast-sliding-mode-based": "pub:0166",
+    "title:2014:containment-control-of-multi-agent-systems-in-a-noisy-communication-environment": "pub:0167",
+    "title:2014:dynamic-behavior-analysis-on-siso-multi-agent-systems-in-a-noisy-environment": "pub:0286",
+    "title:2014:leader-following-output-consensus-in-a-network-of-linear-agents-with-communication-noises": "pub:0284",
+    "title:2014:polynomial-trajectory-tracking-of-networked-euler-lagrange-systems": "pub:0285",
+    "title:2014:professor-institute-of-automation-chinese-academy-of-sciences": "work:0004",
+    "title:2014:second-order-consensus-of-networked-mechanical-systems-with-communication-delays": "pub:0283",
+    "title:2014:stochastic-consensus-of-linear-multi-agent-systems-communication-noises-and-markovian-switching-topologies": "pub:0288",
+    "title:2015:adjunct-professor-university-of-chinese-academy-of-sciences": "work:0005",
+    "title:2015:an-inversion-free-fuzzy-predictive-control-for-piezoelectric-actuators": "pub:0281",
+    "title:2015:an-inversion-free-model-predictive-control-with-error-compensation-for-piezoelectric-actuators": "pub:0280",
+    "title:2015:consensus-seeking-in-a-network-of-discrete-time-linear-agents-with-communication-noises": "pub:0165",
+    "title:2015:containment-control-of-continuous-time-linear-multi-agent-systems-with-aperiodic-sampling": "pub:0161",
+    "title:2015:continuous-time-multi-agent-network-for-distributed-least-absolute-deviation": "pub:0276",
+    "title:2015:coordinated-transportation-of-a-group-of-unmanned-ground-vehicles": "pub:0279",
+    "title:2015:distributed-exponential-finite-time-coordination-of-multi-agent-systems-containment-control-and-consensus": "pub:0164",
+    "title:2015:leader-following-consensus-of-discrete-time-linear-multi-agent-systems-with-communication-noises": "pub:0278",
+    "title:2015:modeling-and-control-of-piezoelectric-inertia-friction-actuators-review-and-future-research-directions": "pub:0160",
+    "title:2015:neural-network-based-nonlinear-model-predictive-control-for-piezoelectric-actuators": "pub:0159",
+    "title:2015:seeking-consensus-in-networks-of-linear-agents-communication-noises-and-markovian-switching-topologies": "pub:0163",
+    "title:2015:senior-research-associate-the-chinese-university-of-hong-kong": "work:0011",
+    "title:2015:shared-control-for-teleoperation-enhanced-by-autonomous-obstacle-avoidance-of-robot-manipulator": "pub:0277",
+    "title:2015:spiking-neural-network-based-target-tracking-control-for-autonomous-mobile-robots": "pub:0162",
+    "title:2016:advances-in-neural-networks": "pub:0002",
+    "title:2016:an-active-disturbance-rejection-controller-with-hysteresis-compensation-for-piezoelectric-actuators": "pub:0273",
+    "title:2016:an-inversion-free-predictive-controller-for-piezoelectric-actuators-based-on-a-dynamic-linearized-neural-network-model": "pub:0155",
+    "title:2016:an-semg-driven-neuromuskeloskeletal-model-of-upper-limb-for-rehabilitation-robot-control": "pub:0266",
+    "title:2016:containment-control-of-multi-agent-systems-with-dynamic-leaders-based-on-a-pin-type-approach": "pub:0152",
+    "title:2016:convergence-rate-of-leader-following-consensus-of-networks-of-discrete-time-linear-agents-in-noisy-environments": "pub:0270",
+    "title:2016:design-and-dynamic-analysis-for-amoeba-like-robot-s-turning-mechanism-applied-with-spring-and-damp-system": "pub:0267",
+    "title:2016:distributed-tracking-control-of-uncertain-multiple-manipulators-under-switching-topologies-using-neural-networks": "pub:0274",
+    "title:2016:guest-editorial-special-issue-on-neurodynamic-systems-for-optimization-and-applications": "pub:0008",
+    "title:2016:ileg-a-lower-limb-rehabilitation-robot-design-control-and-experiments": "pub:0153",
+    "title:2016:learning-time-optimal-anti-swing-trajectories-for-overhead-crane-systems": "pub:0275",
+    "title:2016:neural-learning-enhanced-teleoperation-control-of-robots-with-uncertainties": "pub:0272",
+    "title:2016:neural-network-based-model-predictive-control-for-piezoelectric-actuated-stick-slip-micro-positioning-devices": "pub:0271",
+    "title:2016:on-convergence-rate-of-leader-following-consensus-of-linear-multi-agent-systems-with-communication-noises": "pub:0151",
+    "title:2016:optimal-formation-of-multi-robot-systems-based-on-a-recurrent-neural-network": "pub:0156",
+    "title:2016:reaching-a-consensus-in-networks-of-high-order-integral-agents-under-switching-directed-topologies": "pub:0157",
+    "title:2016:reaching-a-stochastic-consensus-in-noisy-networks-of-linear-mimo-agents-dynamic-output-feedback-and-convergence-rate": "pub:0158",
+    "title:2016:recent-advances-in-rehabilitation-robots-and-intelligent-assistance-systems": "pub:0007",
+    "title:2016:svr-based-estimation-for-the-motion-trajectory-of-human-lower-limb-using-acceleration-signals": "pub:0268",
+    "title:2016:teleoperation-control-of-baxter-robot-based-on-human-motion-capture": "pub:0269",
+    "title:2016:towards-patients-motion-intention-recognition-dynamics-identification-of-a-lower-limb-rehabilitation-robot-an-llrr": "pub:0154",
+    "title:2016:visiting-scholar-bournemouth-university": "work:0012",
+    "title:2017:a-composite-controller-for-piezoelectric-actuators-with-model-predictive-control-and-hysteresis-compensation": "pub:0258",
+    "title:2017:a-fast-and-stable-guidewire-model-for-minimally-invasive-vascular-surgery-based-on-lagrange-multipliers": "pub:0265",
+    "title:2017:a-neural-network-based-modelling-approach-for-a-piezoelectric-actuated-stick-slip-positioning-device": "pub:0253",
+    "title:2017:an-adaptive-takagi-sugeno-model-based-fuzzy-predictive-controller-for-piezoelectric-actuators": "pub:0147",
+    "title:2017:an-iterative-learning-controller-for-a-cable-driven-hand-rehabilitation-robot": "pub:0255",
+    "title:2017:automated-axis-alignment-for-a-nano-manipulator-inside-sem-and-its-error-optimization": "pub:0149",
+    "title:2017:development-of-a-power-line-inspection-robot-with-hybrid-operation-modes": "pub:0256",
+    "title:2017:hand-gesture-recognition-using-myo-armhand": "pub:0257",
+    "title:2017:leader-following-consensus-of-multi-agent-systems-with-dynamic-leader-and-measurement-noises": "pub:0262",
+    "title:2017:neural-learning-based-telerobot-control-with-guaranteed-performance": "pub:0148",
+    "title:2017:neuro-adaptive-containment-seeking-of-multiple-networking-agents-with-unknown-dynamics": "pub:0264",
+    "title:2017:operation-condition-design-based-on-the-qualitative-and-quantitative-analysis-for-glycosylation-reactions": "pub:0261",
+    "title:2017:preliminary-study-on-the-design-and-control-of-a-pneumatically-actuated-hand-rehabilitation-device": "pub:0259",
+    "title:2017:set-valued-system-identification-methods-in-retrospective-cohort-study-and-applications-to-gwas": "pub:0263",
+    "title:2017:stochastic-consensus-of-single-integrator-multi-agent-systems-under-relative-state-dependent-measurement-noises-and": "pub:0150",
+    "title:2017:task-space-adaptive-dynamic-modularity-control-of-free-floating-space-manipulators": "pub:0254",
+    "title:2017:towards-robot-assisted-post-stroke-hand-rehabilitation-fugl-meyer-gesture-recognition-using-semg": "pub:0260",
+    "title:2017:visiting-scholar-texas-a-m-university-at-qatar": "work:0013",
+    "title:2018:a-fusion-measurement-method-based-on-kalman-filter-with-improved-state-block-and-neural-network-for-nanometer": "pub:0248",
+    "title:2018:a-neural-network-based-controller-for-piezoelectric-actuated-stick-slip-devices": "pub:0146",
+    "title:2018:a-projection-based-algorithm-for-constrained-l1-minimization-optimization-with-application-to-sparse-signal": "pub:0251",
+    "title:2018:a-virtual-reality-based-training-and-assessment-system-for-hand-rehabilitation": "pub:0246",
+    "title:2018:brain-slices-microscopic-detection-using-simplified-ssd-with-cycle-gan-data-augmentation": "pub:0247",
+    "title:2018:design-and-control-of-a-wearable-hand-rehabilitation-robot": "pub:0143",
+    "title:2018:multiple-performance-analysis-for-nonlinear-networked-control-systems-with-limited-channels": "pub:0252",
+    "title:2018:neural-information-processing": "pub:0001",
+    "title:2018:operation-space-design-of-microbial-fuel-cells-combined-anaerobic-anoxic-oxic-process-based-on-support-vector": "pub:0145",
+    "title:2018:sampled-data-based-mean-square-bipartite-consensus-of-double-integrator-multi-agent-systems-with-measurement-noises": "pub:0249",
+    "title:2018:spiking-neural-network-based-fugl-meyer-hand-gesture-recognition-for-wearable-hand-rehabilitation-robot": "pub:0250",
+    "title:2018:spiking-neural-networks-model-learning-algorithms-and-applications": "pub:0319",
+    "title:2018:time-optimal-trajectory-planning-for-delta-robot-based-on-quintic-pythagorean-hodograph-curves": "pub:0144",
+    "title:2019:a-composite-controller-for-piezoelectric-actuators-based-on-action-dependent-dual-heuristic-programming-and-model": "pub:0243",
+    "title:2019:a-measuring-method-for-nano-displacement-based-on-fusing-data-of-self-sensing-and-time-digit-conversion": "pub:0140",
+    "title:2019:adaptive-neural-admittance-control-for-collision-avoidance-in-human-robot-collaborative-tasks": "pub:0241",
+    "title:2019:analysis-of-opinion-dynamics-in-social-networks-subject-to-time-varying-topologies": "pub:0242",
+    "title:2019:design-and-validation-of-an-asymmetric-bowden-cable-driven-series-elastic-actuator": "pub:0239",
+    "title:2019:dual-arm-cooperation-based-on-visual-servo-control": "pub:0245",
+    "title:2019:finite-time-convergence-adaptive-fuzzy-control-of-uncertain-dual-arm-robot-with-unknown-kinematics-and-dynamics": "pub:0141",
+    "title:2019:mirror-training-of-a-cable-driven-hand-rehabilitation-robot-based-on-surface-electromyography-semg": "pub:0240",
+    "title:2019:neural-networks-enhanced-adaptive-admittance-control-of-optimized-robot-environment-interaction": "pub:0142",
+    "title:2019:piezoelectric-single-crystal-based-nano-scale-actuator-and-its-amplifying-mechanism": "pub:0244",
+    "title:2019:robotic-control-for-industrial-and-service-applications": "pub:0006",
+    "title:2020:a-fast-compression-algorithm-based-on-the-variable-block-for-3d-point-cloud-data": "pub:0238",
+    "title:2020:an-adaptive-fuzzy-predictive-controller-with-hysteresis-compensation-for-piezoelectric-actuators": "pub:0122",
+    "title:2020:an-automatic-rehabilitation-assessment-system-for-hand-function-based-on-leap-motion-and-ensemble-learning": "pub:0123",
+    "title:2020:composite-learning-enhanced-robot-impedance-control": "pub:0137",
+    "title:2020:data-driven-hydrodynamic-modeling-for-a-flippers-driven-underwater-vehicle-manipulator-system": "pub:0236",
+    "title:2020:design-and-control-of-an-index-finger-exoskeleton-with-cable-driven-translational-joints": "pub:0237",
+    "title:2020:energy-based-optimal-dynamic-stealth-false-data-injection-attacks-on-the-smart-grid": "pub:0235",
+    "title:2020:exponential-finite-time-consensus-of-fractional-order-multi-agent-systems": "pub:0139",
+    "title:2020:group-consensus-for-euler-lagrange-multi-agent-systems-with-dynamic-event-triggered-control": "pub:0234",
+    "title:2020:learning-impedance-control-of-robots-with-enhanced-transient-and-steady-state-control-performances": "pub:0130",
+    "title:2020:rnn-for-perturbed-manipulability-optimization-of-manipulators-based-on-a-distributed-scheme-a-game-theoretic-perspective": "pub:0138",
+    "title:2020:semiglobal-exponential-control-of-euler-lagrange-systems-using-a-sliding-mode-disturbance-observer": "pub:0135",
+    "title:2020:uncertainty-and-disturbance-estimator-based-control-of-a-flapping-wing-aerial-vehicle-with-unknown-backlash-like": "pub:0136",
+    "title:2021:a-convolutional-neural-network-with-multi-scale-kernel-and-feature-fusion-for-semg-based-gesture-recognition": "pub:0228",
+    "title:2021:a-neural-network-based-model-predictive-controller-for-displacement-tracking-of-piezoelectric-actuator-with-feedback": "pub:0111",
+    "title:2021:a-rapid-spiking-neural-network-approach-with-an-application-on-hand-gesture-recognition": "pub:0134",
+    "title:2021:a-real-time-tracking-controller-for-piezoelectric-actuators-based-on-reinforcement-learning-and-inverse-compensation": "pub:0112",
+    "title:2021:a-speed-measurement-method-for-underwater-robots-using-an-artificial-lateral-line-sensor": "pub:0110",
+    "title:2021:a-transfer-learning-model-for-gesture-recognition-based-on-the-deep-feature-extracted-by-cnn": "pub:0118",
+    "title:2021:active-disturbance-rejection-control-for-a-fluid-driven-hand-rehabilitation-device": "pub:0116",
+    "title:2021:adaptive-takagi-sugeno-fuzzy-model-and-model-predictive-control-of-pneumatic-artificial-muscles": "pub:0114",
+    "title:2021:adaptive-takagi-sugeno-fuzzy-model-for-pneumatic-artificial-muscles": "pub:0232",
+    "title:2021:an-effective-microscopic-detection-method-for-automated-silicon-substrate-ultra-microtome-asum": "pub:0128",
+    "title:2021:an-ultra-stretchable-and-highly-sensitive-photoelectric-effect-based-strain-sensor-implementation-and-applications": "pub:0115",
+    "title:2021:asymmetric-bounded-neural-control-for-an-uncertain-robot-by-state-feedback-and-output-feedback": "pub:0133",
+    "title:2021:attitude-control-for-flapping-wing-micro-aerial-vehicle-based-on-acp-theory": "pub:0316",
+    "title:2021:automated-silicon-substrate-ultra-microtome-for-automating-the-collection-of-brain-sections-in-array-tomograph": "pub:0117",
+    "title:2021:composite-learning-enhanced-neural-control-for-robot-manipulator-with-output-error-constraints": "pub:0126",
+    "title:2021:design-and-validation-of-a-self-aligning-index-finger-exoskeleton-for-post-stroke-rehabilitation": "pub:0119",
+    "title:2021:disturbance-observer-based-control-for-an-underwater-biomimetic-vehicle-manipulator-system-with-mismatched-disturbances": "pub:0233",
+    "title:2021:force-sensorless-admittance-control-for-teleoperation-of-uncertain-robot-manipulator-using-neural-networks": "pub:0132",
+    "title:2021:iterative-assist-as-needed-control-with-interaction-factor-for-rehabilitation-robots": "pub:0121",
+    "title:2021:neural-control-of-robot-manipulators-with-trajectory-tracking-constraints-and-input-saturation": "pub:0125",
+    "title:2021:novel-sliding-mode-disturbance-observer-based-tracking-control-with-applications-to-robot-manipulators": "pub:0120",
+    "title:2021:online-adaptive-and-attention-based-reference-path-generation-for-upper-limb-rehabilitation-robot": "pub:0227",
+    "title:2021:optimal-defense-resource-allocation-and-geographically-feasible-hexagonal-topology-construction-for-power-grid-security": "pub:0229",
+    "title:2021:overview-of-design-and-modeling-of-series-elastic-actuators-with-applications-on-robotics": "pub:0318",
+    "title:2021:passive-hand-rehabilitation-training-through-robots-an-iterative-learning-control-approach": "pub:0230",
+    "title:2021:prediction-based-seabed-terrain-following-control-for-an-underwater-vehicle-manipulator-system": "pub:0129",
+    "title:2021:quantitative-taxonomy-of-hand-kinematics-based-on-long-short-term-memory-neural-network": "pub:0226",
+    "title:2021:real-time-underwater-onboard-vision-sensing-system-for-robotic-gripping": "pub:0124",
+    "title:2021:research-on-energy-saving-mechanism-of-fish-schooling-a-review": "pub:0317",
+    "title:2021:snoring-detection-based-on-a-stretchable-strain-sensor": "pub:0127",
+    "title:2021:stability-guaranteed-variable-impedance-control-of-robots-based-on-approximate-dynamic-inversion": "pub:0131",
+    "title:2021:ucas-hand-an-underactuated-powered-hand-exoskeleton-for-assisting-grasping-task": "pub:0231",
+    "title:2022:a-multimodal-fusion-model-for-estimating-human-hand-force-comparing-surface-electromyography-and-ultrasound-signals": "pub:0090",
+    "title:2022:a-policy-gradient-algorithm-integrating-long-and-short-term-rewards-for-soft-continuum-arm-control": "pub:0089",
+    "title:2022:a-survey-of-the-intelligent-control-of-the-upper-limb-rehabilitation-exoskeleton": "pub:0314",
+    "title:2022:a-time-series-augmentation-method-based-on-empirical-mode-decomposition-and-integrated-lstm-neural-network": "pub:0222",
+    "title:2022:adaptive-constrained-impedance-control-for-human-robot-co-transportation": "pub:0093",
+    "title:2022:an-approximate-neuro-optimal-solution-of-discounted-guaranteed-cost-control-design": "pub:0107",
+    "title:2022:an-automatic-hand-rehabilitation-assessment-system-implementation-and-experiments": "pub:0221",
+    "title:2022:consistent-extended-kalman-filter-design-for-maneuvering-target-tracking-and-its-application-on-hand-position-tracking": "pub:0095",
+    "title:2022:containment-control-with-input-and-velocity-constraints": "pub:0094",
+    "title:2022:design-and-control-of-an-underactuated-finger-exoskeleton-for-assisting-activities-of-daily-living": "pub:0100",
+    "title:2022:design-and-hysteresis-modeling-of-a-miniaturized-elastomer-based-clutched-torque-sensor": "pub:0096",
+    "title:2022:design-and-locomotion-control-of-a-dactylopteridae-inspired-biomimetic-underwater-vehicle-with-hybrid-propulsion": "pub:0109",
+    "title:2022:design-manipulability-analysis-and-optimization-of-an-index-finger-exoskeleton-for-stroke-rehabilitation": "pub:0101",
+    "title:2022:design-of-a-novel-flexible-assistive-hand-exoskeleton": "pub:0225",
+    "title:2022:development-and-motion-control-of-biomimetic-underwater-robots-a-survey": "pub:0108",
+    "title:2022:development-and-stiffness-optimization-for-a-flexible-tail-robotic-fish": "pub:0105",
+    "title:2022:development-of-an-untethered-adaptive-thumb-exoskeleton-for-delicate-rehabilitation-assistance": "pub:0091",
+    "title:2022:evolution-of-opinions-with-estimation-and-interference": "pub:0223",
+    "title:2022:finite-time-sliding-mode-control-for-uvms-via-t-s-fuzzy-approach": "pub:0099",
+    "title:2022:flexible-tactile-sensing-technology-and-its-application-in-medical-rehabilitation-robots": "pub:0315",
+    "title:2022:fsd-slam-a-fast-semi-direct-slam-algorithm": "pub:0103",
+    "title:2022:fugl-meyer-hand-motor-imagination-recognition-for-brain-computer-interfaces-using-only-fnirs": "pub:0102",
+    "title:2022:hand-position-tracking-based-on-optimized-consistent-extended-kalman-filter": "pub:0224",
+    "title:2022:learning-accurate-and-stable-point-to-point-motions-a-dynamic-system-approach": "pub:0097",
+    "title:2022:quantitative-assessment-of-hand-motor-function-for-post-stroke-rehabilitation-based-on-hagcn-and-multi-modality-fusion": "pub:0092",
+    "title:2022:relentless-false-data-injection-attacks-against-kalman-filter-based-detection-in-smart-grid": "pub:0098",
+    "title:2022:self-learning-robust-control-synthesis-and-trajectory-tracking-of-uncertain-dynamics": "pub:0106",
+    "title:2022:target-tracking-control-of-a-biomimetic-underwater-vehicle-through-deep-reinforcement-learning": "pub:0104",
+    "title:2023:a-compliant-elbow-exoskeleton-with-an-sea-at-interaction-port": "pub:0216",
+    "title:2023:a-fuzzy-model-predictive-controller-for-stick-slip-type-piezoelectric-actuators": "pub:0072",
+    "title:2023:a-neural-network-based-framework-for-variable-impedance-skills-learning-from-demonstrations": "pub:0088",
+    "title:2023:a-novel-dynamic-movement-primitives-for-learning-from-demonstrations": "pub:0213",
+    "title:2023:a-pressure-based-high-quality-wrist-pulse-measurement-system-with-an-application-in-emotion-analysis": "pub:0070",
+    "title:2023:a-two-dimensional-reticular-core-optical-waveguide-sensor-for-tactile-and-positioning-sensing": "pub:0219",
+    "title:2023:autonomous-skill-learning-of-water-polo-ball-heading-for-a-robotic-fish-curriculum-and-verification": "pub:0080",
+    "title:2023:binocular-structured-light-3d-reconstruction-system-for-low-light-underwater-environments-design-modeling-and-laser": "pub:0076",
+    "title:2023:completely-stealthy-fdi-attack-against-state-estimation-in-networked-control-systems": "pub:0085",
+    "title:2023:cooperative-filtering-with-range-measurements-a-distributed-constrained-zonotopic-method": "pub:0214",
+    "title:2023:decoding-electromyographic-signal-with-multiple-labels-for-hand-gesture-recognition": "pub:0075",
+    "title:2023:design-an-assistive-hand-exoskeleton-based-on-the-principles-of-the-human-hand-grasp": "pub:0215",
+    "title:2023:design-and-optimization-of-an-index-finger-exoskeleton-with-semi-wrapped-fixture-and-series-elastic-actuator": "pub:0073",
+    "title:2023:distributed-dynamic-event-triggered-control-for-euler-lagrange-multi-agent-systems-with-parametric-uncertainties": "pub:0087",
+    "title:2023:human-robot-shared-control-system-based-on-3d-point-cloud-and-teleoperation": "pub:0081",
+    "title:2023:intentional-blocking-based-photoelectric-soft-pressure-sensor-with-high-sensitivity-and-stability": "pub:0083",
+    "title:2023:iterative-assist-as-needed-control-with-skill-learning-for-physical-human-robot-interaction": "pub:0220",
+    "title:2023:learning-english-writing-skills-from-images": "pub:0218",
+    "title:2023:learning-robust-point-to-point-motions-adversarially-a-stochastic-differential-equation-approach": "pub:0084",
+    "title:2023:learning-stable-nonlinear-dynamical-system-from-one-demonstration": "pub:0217",
+    "title:2023:multi-modal-fusion-for-robust-hand-gesture-recognition-based-on-heterogeneous-networks": "pub:0077",
+    "title:2023:neuro-optimal-trajectory-tracking-with-value-iteration-of-discrete-time-nonlinear-dynamics": "pub:0082",
+    "title:2023:optimal-resource-allocation-and-feasible-hexagonal-topology-for-cyber-physical-systems": "pub:0079",
+    "title:2023:professor-institute-of-automation-chinese-academy-of-sciences": "work:0003",
+    "title:2023:real-time-velocity-vector-resolving-of-artificial-lateral-line-array-with-fishlike-motion-noise-suppression": "pub:0071",
+    "title:2023:reconstruction-of-incomplete-surface-electromyography-based-on-an-adversarial-autoencoder-network": "pub:0074",
+    "title:2023:spatial-repetitive-impedance-learning-control-for-robot-assisted-rehabilitation": "pub:0078",
+    "title:2023:uniform-convergence-for-directed-time-varying-signed-networks-under-generalized-laplacian-class-model": "pub:0086",
+    "title:2024:a-fast-online-elastic-spine-based-stiffness-adjusting-mechanism-for-fishlike-swimming": "pub:0063",
+    "title:2024:a-human-robot-collaboration-controller-utilizing-confidence-for-disagreement-adjustment": "pub:0059",
+    "title:2024:a-hybrid-controller-for-musculoskeletal-robots-targeting-lifting-tasks-in-industrial-metaverse": "pub:0064",
+    "title:2024:a-light-waveguide-bending-sensor-with-a-high-sensing-range-and-high-sensitivity": "pub:0208",
+    "title:2024:boosting-personalized-musculoskeletal-modeling-with-deep-transfer-learning-a-case-study": "pub:0212",
+    "title:2024:data-based-iterative-learning-control-a-nonconservative-approach-via-lmi-techniques": "pub:0210",
+    "title:2024:design-and-modeling-of-a-bioinspired-flexible-finger-exoskeleton-for-strength-augmentation": "pub:0057",
+    "title:2024:encoding-variable-stiffness-skills-with-interaction-force-and-motion-information-for-robot-environment-interaction": "pub:0211",
+    "title:2024:focws-a-high-sensitive-flexible-optical-curvature-sensor-inspired-by-arthropod-sensory-systems": "pub:0207",
+    "title:2024:learning-a-stable-dynamic-system-with-a-lyapunov-energy-function-for-demonstratives-using-neural-networks": "pub:0209",
+    "title:2024:learning-based-discontinuous-path-following-control-for-a-biomimetic-underwater-vehicle": "pub:0066",
+    "title:2024:multi-contact-intrinsic-force-sensing-method-of-a-flexible-finger-for-hand-assistance": "pub:0062",
+    "title:2024:neural-li-nard-system-learning-periodic-manipulation-skills-through-dynamical-systems": "pub:0060",
+    "title:2024:passive-model-predictive-impedance-control-for-safe-physical-human-robot-interaction": "pub:0069",
+    "title:2024:pdd-post-disaster-dataset-for-human-detection-and-performance-evaluation": "pub:0065",
+    "title:2024:sample-observed-soft-actor-critic-learning-for-path-following-of-a-biomimetic-underwater-vehicle": "pub:0061",
+    "title:2024:stealthy-false-data-injection-attacks-against-the-summation-detector-in-cyber-physical-systems": "pub:0058",
+    "title:2024:toward-generalizable-robotic-dual-arm-flipping-manipulation": "pub:0067",
+    "title:2024:water-mbsl-underwater-movable-binocular-structured-light-based-high-precision-dense-reconstruction-framework": "pub:0068",
+    "title:2025:a-compact-dual-core-waveguide-bending-sensor-for-embodied-joint-angle-measurement": "pub:0036",
+    "title:2025:a-fuzzy-encoded-dual-modal-soft-glove-for-gesture-and-grasping-object-classification": "pub:0042",
+    "title:2025:a-microforce-measurement-device-based-on-multi-stage-optical-amplification": "pub:0033",
+    "title:2025:a-systematic-review-on-hand-exoskeletons-from-the-mechatronics-aspect": "pub:0035",
+    "title:2025:a-tactile-proximity-dual-mode-photoelectric-sensor-implementation-and-applications": "pub:0038",
+    "title:2025:adjunct-professor-institute-of-automation-chinese-academy-of-sciences": "work:0002",
+    "title:2025:artificial-lateral-line-sensor-for-robotic-fish-speed-measurement-based-on-surface-flow-field-detection-and-turbulence": "pub:0055",
+    "title:2025:autonomous-free-floating-underwater-assembly-control-for-an-underwater-biomimetic-vehicle-manipulator-system": "pub:0046",
+    "title:2025:bioinspired-smart-triboelectric-soft-pneumatic-actuator-enabled-hand-rehabilitation-robot": "pub:0052",
+    "title:2025:cruise-and-operation-of-a-biomimetic-underwater-vehicle-via-parametrization-adaptive-model-predictive-control": "pub:0053",
+    "title:2025:design-and-performance-analysis-of-series-parallel-self-aligning-index-finger-exoskeleton": "pub:0047",
+    "title:2025:developing-an-assist-as-needed-control-strategy-for-rehabilitation-through-ideal-performance-comparison": "pub:0041",
+    "title:2025:distinguished-professor-university-of-chinese-academy-of-sciences": "work:0001",
+    "title:2025:editorial-for-special-issue-on-embodied-intelligence": "pub:0005",
+    "title:2025:eic-framework-for-hand-exoskeletons-based-on-a-multimodal-large-language-model": "pub:0205",
+    "title:2025:electronics-free-pneumatic-robots-for-post-stroke-rehabilitation": "pub:0043",
+    "title:2025:focers-an-ultra-sensitive-and-robust-soft-optical-3d-tactile-sensor": "pub:0051",
+    "title:2025:formation-under-communication-constraints-control-performance-meets-channel-capacity": "pub:0045",
+    "title:2025:generalized-discrete-time-variable-gain-adrc-for-nonlinear-systems-and-its-application-to-parallel-teleoperated": "pub:0049",
+    "title:2025:hierarchical-optimization-for-personalized-hand-and-wrist-musculoskeletal-modeling-and-motion-estimation": "pub:0056",
+    "title:2025:muscle-synergy-based-iterative-learning-control-for-upper-limb-functional-electrical-stimulation-in-stroke": "pub:0040",
+    "title:2025:neural-lyapunov-fusion-stable-dynamical-system-learning-for-robotic-motion-generation": "pub:0204",
+    "title:2025:neurologically-inspired-transparent-interaction-for-wearable-exoskeletons": "pub:0037",
+    "title:2025:optimal-event-triggered-neural-learning-tracking-control-for-pneumatic-muscle-antagonistic-joint-with-asymmetric": "pub:0034",
+    "title:2025:physics-informed-deep-transfer-learning-for-semg-based-multiple-joint-angle-and-torque-estimation": "pub:0048",
+    "title:2025:robust-dynamical-systems-learning-for-robot-assisted-point-to-point-rehabilitation-training": "pub:0206",
+    "title:2025:secure-synchronization-control-of-markovian-jump-neural-networks-under-dos-attacks-with-memory-based-adaptive-etm": "pub:0050",
+    "title:2025:simultaneous-estimation-of-human-motion-intention-and-time-varying-arm-stiffness-for-enhanced-human-robot-interaction": "pub:0054",
+    "title:2025:special-topic-embodied-intelligence": "pub:0004",
+    "title:2025:ssdvm-a-sliding-strip-discrete-vortex-method-applied-to-hydrodynamic-calculations-for-robotic-fish": "pub:0039",
+    "title:2025:voluntary-control-of-the-hand-assistive-exoskeleton-based-on-the-semg-driven-musculoskeletal-model": "pub:0044",
+    "title:2026:a-fine-grained-comprehensive-and-quantitative-rehabilitation-assessment-system-based-on-depth-camera": "pub:0020",
+    "title:2026:a-systematic-review-of-respiratory-monitoring-and-assistance-techniques-from-a-pulmonary-rehabilitation-robot": "pub:0026",
+    "title:2026:a-unified-framework-for-occlusion-reasoning-and-de-occlusion-in-open-scene-understanding": "pub:0202",
+    "title:2026:art-pose2sim-an-accurate-real-time-markerless-biomechanical-motion-capture-system": "pub:0201",
+    "title:2026:design-and-systematic-assessment-of-a-novel-underactuated-assistive-hand-exoskeleton": "pub:0024",
+    "title:2026:design-modeling-and-application-of-bio-inspired-high-force-output-soft-pneumatic-bending-actuator": "pub:0031",
+    "title:2026:feeling-the-unexpected-restacvla-for-contact-rich-manipulation-via-residual-tactile-representation": "pub:0199",
+    "title:2026:flexible-artificial-lateral-line-based-on-luminous-flux-for-underwater-velocity-vector-estimation": "pub:0017",
+    "title:2026:from-reach-to-insert-tactile-augmented-precision-assembly-under-sub-millimeter-tolerances": "pub:0200",
+    "title:2026:from-scratch-dexterous-grasp-type-annotation-with-sam-and-lightweight-vision-language-models": "pub:0030",
+    "title:2026:functional-grasping-of-floating-tools-in-zero-gravity-space-using-reinforcement-learning-for-dexterous-robotic-hands": "pub:0019",
+    "title:2026:iprodmp-an-enhanced-probabilistic-dynamic-movement-primitives-framework-for-hip-exoskeleton-assisted-lifting": "pub:0029",
+    "title:2026:learning-dynamical-system-based-robot-motions-from-demonstrations-via-ode-driven-diffeomorphic-mappings": "pub:0203",
+    "title:2026:learning-orbitally-stable-dynamics-via-transverse-contraction-criteria-for-modeling-periodic-tasks": "pub:0023",
+    "title:2026:motion-adaptation-for-exoskeletons-across-users-and-tasks-via-meta-learning": "pub:0021",
+    "title:2026:on-explicit-optimal-strategies-for-two-pursuit-evasion-problems-under-distance-condition-in-frame-of-differential-games": "pub:0032",
+    "title:2026:reinforcement-learning-based-sequential-parameter-tuning-for-image-signal-processing": "pub:0025",
+    "title:2026:stf-dianet-a-spatial-frequency-and-temporal-fusion-network-for-adjacent-frame-guided-diaphragm-ultrasound-segmentation": "pub:0198",
+    "title:2026:superelastic-tellurium-thermoelectric-coatings-for-advanced-trimodal-microsensing": "pub:0028",
+    "title:2026:torque-sensorless-physical-human-robot-interaction-in-compliant-robotic-joints": "pub:0010",
+    "title:2026:transparent-lifting-assistance-strategy-for-arm-exoskeletons-using-an-adaptive-torque-controller": "pub:0027"
+  },
+  "uids": {
+    "edu:0001": {
+      "prefix": "edu",
+      "year": 2004,
+      "titles": [
+        "ph.d. degree institute of automation, chinese academy of sciences"
+      ]
+    },
+    "edu:0002": {
+      "prefix": "edu",
+      "year": 2000,
+      "titles": [
+        "bachelor degree nankai university"
+      ]
+    },
+    "pub:0001": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "neural information processing"
+      ]
+    },
+    "pub:0002": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "advances in neural networks"
+      ]
+    },
+    "pub:0003": {
+      "prefix": "pub",
+      "year": 2010,
+      "titles": [
+        "distributed adaptive coordinated control of multi-manipulator systems using neural networks"
+      ]
+    },
+    "pub:0004": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "special topic: embodied intelligence"
+      ]
+    },
+    "pub:0005": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "editorial for special issue on embodied intelligence"
+      ]
+    },
+    "pub:0006": {
+      "prefix": "pub",
+      "year": 2019,
+      "titles": [
+        "robotic control for industrial and service applications"
+      ]
+    },
+    "pub:0007": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "recent advances in rehabilitation robots and intelligent assistance systems"
+      ]
+    },
+    "pub:0008": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "guest editorial: special issue on neurodynamic systems for optimization and applications"
+      ]
+    },
+    "pub:0009": {
+      "prefix": "pub",
+      "year": 2011,
+      "titles": [
+        "editorial to special issue: neural networks for biomedical engineering: information processing, modeling, and control"
+      ]
+    },
+    "pub:0010": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "torque-sensorless physical human-robot interaction in compliant robotic joints"
+      ]
+    },
+    "pub:0011": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "h-grace: human-grasp-guided co-optimization of dexterous hand morphology and grasp poses"
+      ],
+      "doi": "10.1109/tii.2026.3749278"
+    },
+    "pub:0012": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "simulation-derived human torque priors and motion trends for online trajectory generation of lifting exoskeletons"
+      ],
+      "doi": "10.1109/tii.2026.3752162"
+    },
+    "pub:0013": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "robust muscle synergy reconstruction for single-joint upper-limb movements: bridging kinematics and physiological priors via cross-modal distillation"
+      ],
+      "doi": "10.1109/tnsre.2026.3749654"
+    },
+    "pub:0014": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "a fingertip pose reconstruction method based on fiber optic bending sensing"
+      ],
+      "doi": "10.1109/tim.2026.3736149"
+    },
+    "pub:0015": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "vision-language guided interacting hand pose estimation for video-driven robotic imitation"
+      ],
+      "doi": "10.1109/tie.2026.3725371"
+    },
+    "pub:0016": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "user-in-the-loop adaptive mechanostimulation using a structurally engineered hybrid piezoresistive force-sensing"
+      ],
+      "doi": "10.1016/j.xcrp.2026.103505"
+    },
+    "pub:0017": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "flexible artificial lateral line based on luminous flux for underwater velocity vector estimation"
+      ]
+    },
+    "pub:0018": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "magnetic catheter robot with dynamic force feedback for stiffness identification and abnormality detection"
+      ],
+      "doi": "10.1016/j.fmre.2026.03.014"
+    },
+    "pub:0019": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "functional grasping of floating tools in zero-gravity space using reinforcement learning for dexterous robotic hands"
+      ]
+    },
+    "pub:0020": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "a fine-grained, comprehensive, and quantitative rehabilitation assessment system based on depth camera"
+      ]
+    },
+    "pub:0021": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "motion adaptation for exoskeletons across users and tasks via meta-learning"
+      ]
+    },
+    "pub:0022": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "muscle synergy-guided reinforcement learning for embodied musculoskeletal motion skill learning"
+      ],
+      "doi": "10.1109/tbme.2026"
+    },
+    "pub:0023": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "learning orbitally stable dynamics via transverse contraction criteria for modeling periodic tasks"
+      ]
+    },
+    "pub:0024": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "design and systematic assessment of a novel underactuated assistive hand exoskeleton"
+      ]
+    },
+    "pub:0025": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "reinforcement learning-based sequential parameter tuning for image signal processing"
+      ]
+    },
+    "pub:0026": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "a systematic review of respiratory monitoring and assistance techniques from a pulmonary rehabilitation robot perspective"
+      ]
+    },
+    "pub:0027": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "transparent lifting assistance strategy for arm exoskeletons using an adaptive torque controller"
+      ]
+    },
+    "pub:0028": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "superelastic tellurium thermoelectric coatings for advanced trimodal microsensing"
+      ]
+    },
+    "pub:0029": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "iprodmp: an enhanced probabilistic dynamic movement primitives framework for hip exoskeleton-assisted lifting"
+      ]
+    },
+    "pub:0030": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "from-scratch dexterous grasp type annotation with sam and lightweight vision-language models"
+      ]
+    },
+    "pub:0031": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "design, modeling, and application of bio-inspired high-force-output soft pneumatic bending actuator"
+      ]
+    },
+    "pub:0032": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "on explicit optimal strategies for two pursuit-evasion problems under distance condition in frame of differential games"
+      ]
+    },
+    "pub:0033": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "a microforce measurement device based on multi-stage optical amplification"
+      ]
+    },
+    "pub:0034": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "optimal event-triggered neural learning tracking control for pneumatic muscle antagonistic joint with asymmetric constraints"
+      ]
+    },
+    "pub:0035": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "a systematic review on hand exoskeletons from the mechatronics aspect"
+      ]
+    },
+    "pub:0036": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "a compact dual-core waveguide bending sensor for embodied joint angle measurement"
+      ]
+    },
+    "pub:0037": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "neurologically inspired transparent interaction for wearable exoskeletons"
+      ]
+    },
+    "pub:0038": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "a tactile-proximity dual-mode photoelectric sensor: implementation and applications"
+      ]
+    },
+    "pub:0039": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "ssdvm: a sliding strip discrete vortex method applied to hydrodynamic calculations for robotic fish"
+      ]
+    },
+    "pub:0040": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "muscle synergy-based iterative learning control for upper limb functional electrical stimulation in stroke rehabilitation"
+      ]
+    },
+    "pub:0041": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "developing an assist as needed control strategy for rehabilitation through ideal performance comparison"
+      ]
+    },
+    "pub:0042": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "a fuzzy-encoded dual-modal soft glove for gesture and grasping object classification"
+      ]
+    },
+    "pub:0043": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "electronics-free pneumatic robots for post-stroke rehabilitation"
+      ]
+    },
+    "pub:0044": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "voluntary control of the hand assistive exoskeleton based on the semg-driven musculoskeletal model"
+      ]
+    },
+    "pub:0045": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "formation under communication constraints: control performance meets channel capacity"
+      ]
+    },
+    "pub:0046": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "autonomous free-floating underwater assembly control for an underwater biomimetic vehicle-manipulator system"
+      ]
+    },
+    "pub:0047": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "design and performance analysis of series-parallel self-aligning index finger exoskeleton"
+      ]
+    },
+    "pub:0048": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "physics-informed deep transfer learning for semg-based multiple joint angle and torque estimation"
+      ]
+    },
+    "pub:0049": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "generalized discrete-time variable gain adrc for nonlinear systems and its application to parallel teleoperated manipulators"
+      ]
+    },
+    "pub:0050": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "secure synchronization control of markovian jump neural networks under dos attacks with memory-based adaptive etm"
+      ]
+    },
+    "pub:0051": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "focers: an ultra-sensitive and robust soft optical 3d tactile sensor"
+      ]
+    },
+    "pub:0052": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "bioinspired smart triboelectric soft pneumatic actuator-enabled hand rehabilitation robot"
+      ]
+    },
+    "pub:0053": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "cruise and operation of a biomimetic underwater vehicle via parametrization adaptive model predictive control"
+      ]
+    },
+    "pub:0054": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "simultaneous estimation of human motion intention and time-varying arm stiffness for enhanced human-robot interaction"
+      ]
+    },
+    "pub:0055": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "artificial lateral line sensor for robotic fish speed measurement based on surface flow field detection and turbulence noise suppression"
+      ]
+    },
+    "pub:0056": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "hierarchical optimization for personalized hand and wrist musculoskeletal modeling and motion estimation"
+      ]
+    },
+    "pub:0057": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "design and modeling of a bioinspired flexible finger exoskeleton for strength augmentation"
+      ]
+    },
+    "pub:0058": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "stealthy false data injection attacks against the summation detector in cyber-physical systems"
+      ]
+    },
+    "pub:0059": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "a human-robot collaboration controller utilizing confidence for disagreement adjustment"
+      ]
+    },
+    "pub:0060": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "neural liénard system: learning periodic manipulation skills through dynamical systems"
+      ]
+    },
+    "pub:0061": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "sample-observed soft actor-critic learning for path following of a biomimetic underwater vehicle"
+      ]
+    },
+    "pub:0062": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "multi-contact intrinsic force sensing method of a flexible finger for hand assistance"
+      ]
+    },
+    "pub:0063": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "a fast online elastic-spine-based stiffness adjusting mechanism for fishlike swimming"
+      ]
+    },
+    "pub:0064": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "a hybrid controller for musculoskeletal robots targeting lifting tasks in industrial metaverse"
+      ]
+    },
+    "pub:0065": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "pdd: post-disaster dataset for human detection and performance evaluation"
+      ]
+    },
+    "pub:0066": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "learning-based discontinuous path following control for a biomimetic underwater vehicle"
+      ]
+    },
+    "pub:0067": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "toward generalizable robotic dual-arm flipping manipulation"
+      ]
+    },
+    "pub:0068": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "water-mbsl: underwater movable binocular structured light-based high-precision dense reconstruction framework"
+      ]
+    },
+    "pub:0069": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "passive model predictive impedance control for safe physical human-robot interaction"
+      ]
+    },
+    "pub:0070": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "a pressure-based high-quality wrist pulse measurement system with an application in emotion analysis"
+      ]
+    },
+    "pub:0071": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "real-time velocity vector resolving of artificial lateral line array with fishlike motion noise suppression"
+      ]
+    },
+    "pub:0072": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "a fuzzy model predictive controller for stick-slip type piezoelectric actuators"
+      ]
+    },
+    "pub:0073": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "design and optimization of an index finger exoskeleton with semi-wrapped fixture and series elastic actuator"
+      ]
+    },
+    "pub:0074": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "reconstruction of incomplete surface electromyography based on an adversarial autoencoder network"
+      ]
+    },
+    "pub:0075": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "decoding electromyographic signal with multiple labels for hand gesture recognition"
+      ]
+    },
+    "pub:0076": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "binocular structured light 3d reconstruction system for low-light underwater environments: design, modeling and laser-based calibration"
+      ]
+    },
+    "pub:0077": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "multi-modal fusion for robust hand gesture recognition based on heterogeneous networks"
+      ]
+    },
+    "pub:0078": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "spatial repetitive impedance learning control for robot-assisted rehabilitation"
+      ]
+    },
+    "pub:0079": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "optimal resource allocation and feasible hexagonal topology for cyber-physical systems"
+      ]
+    },
+    "pub:0080": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "autonomous skill learning of water polo ball heading for a robotic fish: curriculum and verification"
+      ]
+    },
+    "pub:0081": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "human-robot shared control system based on 3d point cloud and teleoperation"
+      ]
+    },
+    "pub:0082": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "neuro-optimal trajectory tracking with value iteration of discrete-time nonlinear dynamics"
+      ]
+    },
+    "pub:0083": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "intentional blocking based photoelectric soft pressure sensor with high sensitivity and stability"
+      ]
+    },
+    "pub:0084": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "learning robust point-to-point motions adversarially: a stochastic differential equation approach"
+      ]
+    },
+    "pub:0085": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "completely stealthy fdi attack against state estimation in networked control systems"
+      ]
+    },
+    "pub:0086": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "uniform convergence for directed time-varying signed networks under generalized laplacian-class model"
+      ]
+    },
+    "pub:0087": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "distributed dynamic event-triggered control for euler-lagrange multi-agent systems with parametric uncertainties"
+      ]
+    },
+    "pub:0088": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "a neural network based framework for variable impedance skills learning from demonstrations"
+      ]
+    },
+    "pub:0089": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "a policy gradient algorithm integrating long and short-term rewards for soft continuum arm control"
+      ]
+    },
+    "pub:0090": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "a multimodal fusion model for estimating human hand force: comparing surface electromyography and ultrasound signals"
+      ]
+    },
+    "pub:0091": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "development of an untethered adaptive thumb exoskeleton for delicate rehabilitation assistance"
+      ]
+    },
+    "pub:0092": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "quantitative assessment of hand motor function for post-stroke rehabilitation based on hagcn and multi-modality fusion"
+      ]
+    },
+    "pub:0093": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "adaptive constrained impedance control for human-robot co-transportation"
+      ]
+    },
+    "pub:0094": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "containment control with input and velocity constraints"
+      ]
+    },
+    "pub:0095": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "consistent extended kalman filter design for maneuvering target tracking and its application on hand position tracking"
+      ]
+    },
+    "pub:0096": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "design and hysteresis modeling of a miniaturized elastomer-based clutched torque sensor"
+      ]
+    },
+    "pub:0097": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "learning accurate and stable point-to-point motions: a dynamic system approach"
+      ]
+    },
+    "pub:0098": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "relentless false data injection attacks against kalman filter based detection in smart grid"
+      ]
+    },
+    "pub:0099": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "finite-time sliding mode control for uvms via t-s fuzzy approach"
+      ]
+    },
+    "pub:0100": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "design and control of an underactuated finger exoskeleton for assisting activities of daily living"
+      ]
+    },
+    "pub:0101": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "design, manipulability analysis and optimization of an index finger exoskeleton for stroke rehabilitation"
+      ]
+    },
+    "pub:0102": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "fugl-meyer hand motor imagination recognition for brain-computer interfaces using only fnirs"
+      ]
+    },
+    "pub:0103": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "fsd-slam: a fast semi-direct slam algorithm"
+      ]
+    },
+    "pub:0104": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "target tracking control of a biomimetic underwater vehicle through deep reinforcement learning"
+      ]
+    },
+    "pub:0105": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "development and stiffness optimization for a flexible-tail robotic fish"
+      ]
+    },
+    "pub:0106": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "self-learning robust control synthesis and trajectory tracking of uncertain dynamics"
+      ]
+    },
+    "pub:0107": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "an approximate neuro-optimal solution of discounted guaranteed cost control design"
+      ]
+    },
+    "pub:0108": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "development and motion control of biomimetic underwater robots: a survey"
+      ]
+    },
+    "pub:0109": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "design and locomotion control of a dactylopteridae-inspired biomimetic underwater vehicle with hybrid propulsion"
+      ]
+    },
+    "pub:0110": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "a speed measurement method for underwater robots using an artificial lateral line sensor"
+      ]
+    },
+    "pub:0111": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "a neural network based model predictive controller for displacement tracking of piezoelectric actuator with feedback delays"
+      ]
+    },
+    "pub:0112": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "a real-time tracking controller for piezoelectric actuators based on reinforcement learning and inverse compensation"
+      ]
+    },
+    "pub:0113": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "a fusion measurement method for nano-displacement based on kalman filter and neural network"
+      ],
+      "doi": "10.2316/j.2021.206-0421"
+    },
+    "pub:0114": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "adaptive takagi-sugeno fuzzy model and model predictive control of pneumatic artificial muscles"
+      ]
+    },
+    "pub:0115": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "an ultra-stretchable and highly sensitive photoelectric effect-based strain sensor: implementation and applications"
+      ]
+    },
+    "pub:0116": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "active disturbance rejection control for a fluid-driven hand rehabilitation device"
+      ]
+    },
+    "pub:0117": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "automated silicon-substrate ultra-microtome for automating the collection of brain sections in array tomograph"
+      ]
+    },
+    "pub:0118": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "a transfer learning model for gesture recognition based on the deep feature extracted by cnn"
+      ]
+    },
+    "pub:0119": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "design and validation of a self-aligning index finger exoskeleton for post-stroke rehabilitation"
+      ]
+    },
+    "pub:0120": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "novel sliding-mode disturbance observer-based tracking control with applications to robot manipulators"
+      ]
+    },
+    "pub:0121": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "iterative assist-as-needed control with interaction factor for rehabilitation robots"
+      ]
+    },
+    "pub:0122": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "an adaptive fuzzy predictive controller with hysteresis compensation for piezoelectric actuators"
+      ]
+    },
+    "pub:0123": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "an automatic rehabilitation assessment system for hand function based on leap motion and ensemble learning"
+      ]
+    },
+    "pub:0124": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "real-time underwater onboard vision sensing system for robotic gripping"
+      ]
+    },
+    "pub:0125": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "neural control of robot manipulators with trajectory tracking constraints and input saturation"
+      ]
+    },
+    "pub:0126": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "composite learning enhanced neural control for robot manipulator with output error constraints"
+      ]
+    },
+    "pub:0127": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "snoring detection based on a stretchable strain sensor"
+      ]
+    },
+    "pub:0128": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "an effective microscopic detection method for automated silicon-substrate ultra-microtome (asum)"
+      ]
+    },
+    "pub:0129": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "prediction-based seabed terrain following control for an underwater vehicle-manipulator system"
+      ]
+    },
+    "pub:0130": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "learning impedance control of robots with enhanced transient and steady-state control performances"
+      ]
+    },
+    "pub:0131": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "stability-guaranteed variable impedance control of robots based on approximate dynamic inversion"
+      ]
+    },
+    "pub:0132": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "force sensorless admittance control for teleoperation of uncertain robot manipulator using neural networks"
+      ]
+    },
+    "pub:0133": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "asymmetric bounded neural control for an uncertain robot by state feedback and output feedback"
+      ]
+    },
+    "pub:0134": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "a rapid spiking neural network approach with an application on hand gesture recognition"
+      ]
+    },
+    "pub:0135": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "semiglobal exponential control of euler-lagrange systems using a sliding-mode disturbance observer"
+      ]
+    },
+    "pub:0136": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "uncertainty and disturbance estimator-based control of a flapping wing aerial vehicle with unknown backlash-like hysteresis"
+      ]
+    },
+    "pub:0137": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "composite learning enhanced robot impedance control"
+      ]
+    },
+    "pub:0138": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "rnn for perturbed manipulability optimization of manipulators based on a distributed scheme: a game-theoretic perspective"
+      ]
+    },
+    "pub:0139": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "exponential finite-time consensus of fractional-order multi-agent systems"
+      ]
+    },
+    "pub:0140": {
+      "prefix": "pub",
+      "year": 2019,
+      "titles": [
+        "a measuring method for nano displacement based on fusing data of self-sensing and time-digit conversion"
+      ]
+    },
+    "pub:0141": {
+      "prefix": "pub",
+      "year": 2019,
+      "titles": [
+        "finite-time convergence adaptive fuzzy control of uncertain dual-arm robot with unknown kinematics and dynamics"
+      ]
+    },
+    "pub:0142": {
+      "prefix": "pub",
+      "year": 2019,
+      "titles": [
+        "neural networks enhanced adaptive admittance control of optimized robot-environment interaction"
+      ]
+    },
+    "pub:0143": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "design and control of a wearable hand rehabilitation robot"
+      ]
+    },
+    "pub:0144": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "time-optimal trajectory planning for delta robot based on quintic pythagorean-hodograph curves"
+      ]
+    },
+    "pub:0145": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "operation space design of microbial fuel cells combined anaerobic-anoxic-oxic process based on support vector regression inverse model"
+      ]
+    },
+    "pub:0146": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "a neural-network-based controller for piezoelectric-actuated stick-slip devices"
+      ]
+    },
+    "pub:0147": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "an adaptive takagi-sugeno model based fuzzy predictive controller for piezoelectric actuators"
+      ]
+    },
+    "pub:0148": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "neural-learning based telerobot control with guaranteed performance"
+      ]
+    },
+    "pub:0149": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "automated axis alignment for a nano manipulator inside sem and its error optimization"
+      ]
+    },
+    "pub:0150": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "stochastic consensus of single-integrator multi-agent systems under relative-state dependent measurement noises and time-delays"
+      ]
+    },
+    "pub:0151": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "on convergence rate of leader-following consensus of linear multi-agent systems with communication noises"
+      ]
+    },
+    "pub:0152": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "containment control of multi-agent systems with dynamic leaders based on a pin-type approach"
+      ]
+    },
+    "pub:0153": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "ileg - a lower limb rehabilitation robot: design, control, and experiments"
+      ]
+    },
+    "pub:0154": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "towards patients’ motion intention recognition: dynamics identification of a lower limb rehabilitation robot - an llrr under motion constraints"
+      ]
+    },
+    "pub:0155": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "an inversion-free predictive controller for piezoelectric actuators based on a dynamic linearized neural network model"
+      ]
+    },
+    "pub:0156": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "optimal formation of multi-robot systems based on a recurrent neural network"
+      ]
+    },
+    "pub:0157": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "reaching a consensus in networks of high-order integral agents under switching directed topologies"
+      ]
+    },
+    "pub:0158": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "reaching a stochastic consensus in noisy networks of linear mimo agents: dynamic output-feedback and convergence rate"
+      ]
+    },
+    "pub:0159": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "neural network based nonlinear model predictive control for piezoelectric actuators"
+      ]
+    },
+    "pub:0160": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "modeling and control of piezoelectric inertia-friction actuators: review and future research directions"
+      ]
+    },
+    "pub:0161": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "containment control of continuous-time linear multi-agent systems with aperiodic sampling"
+      ]
+    },
+    "pub:0162": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "spiking neural network-based target tracking control for autonomous mobile robots"
+      ]
+    },
+    "pub:0163": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "seeking consensus in networks of linear agents: communication noises and markovian switching topologies"
+      ]
+    },
+    "pub:0164": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "distributed exponential finite-time coordination of multi-agent systems: containment control and consensus"
+      ]
+    },
+    "pub:0165": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "consensus seeking in a network of discrete-time linear agents with communication noises"
+      ]
+    },
+    "pub:0166": {
+      "prefix": "pub",
+      "year": 2014,
+      "titles": [
+        "containment control of general linear multi-agent systems with multiple dynamic leaders: a fast sliding-mode based approach"
+      ]
+    },
+    "pub:0167": {
+      "prefix": "pub",
+      "year": 2014,
+      "titles": [
+        "containment control of multi-agent systems in a noisy communication environment"
+      ]
+    },
+    "pub:0168": {
+      "prefix": "pub",
+      "year": 2014,
+      "titles": [
+        "a mean square consensus protocol for linear multi-agent systems with communication noises and fixed topologies"
+      ]
+    },
+    "pub:0169": {
+      "prefix": "pub",
+      "year": 2013,
+      "titles": [
+        "sampled-data based average consensus of second-order integral multi-agent systems: switching topologies and communication noises"
+      ]
+    },
+    "pub:0170": {
+      "prefix": "pub",
+      "year": 2013,
+      "titles": [
+        "an inversion-based model predictive control with an integral-of-error state variable for piezoelectric actuators"
+      ]
+    },
+    "pub:0171": {
+      "prefix": "pub",
+      "year": 2013,
+      "titles": [
+        "a distributed hunting approach for multiple autonomous robots"
+      ],
+      "doi": "10.5772/53410"
+    },
+    "pub:0172": {
+      "prefix": "pub",
+      "year": 2012,
+      "titles": [
+        "tracking control of a closed-chain five-bar robot with two degrees of freedom by integration of approximation-based approach and mechanical design"
+      ]
+    },
+    "pub:0173": {
+      "prefix": "pub",
+      "year": 2012,
+      "titles": [
+        "swimming locomotion modeling for bio-mimetic underwater vehicle with two undulating long-fins"
+      ]
+    },
+    "pub:0174": {
+      "prefix": "pub",
+      "year": 2012,
+      "titles": [
+        "integrated design of machine body and control algorithm for improving the robustness of a closed-chain five-bar machine"
+      ]
+    },
+    "pub:0175": {
+      "prefix": "pub",
+      "year": 2011,
+      "titles": [
+        "solving a modified consensus problem of linear multi-agent systems"
+      ]
+    },
+    "pub:0176": {
+      "prefix": "pub",
+      "year": 2011,
+      "titles": [
+        "adaptive tracking control of hybrid machines: a closed-chain five-bar mechanism case"
+      ]
+    },
+    "pub:0177": {
+      "prefix": "pub",
+      "year": 2011,
+      "titles": [
+        "a socially inspired framework for human state inference using expert opinion integration"
+      ]
+    },
+    "pub:0178": {
+      "prefix": "pub",
+      "year": 2011,
+      "titles": [
+        "adaptive neural network tracking control of robot manipulators with prescribed performance"
+      ]
+    },
+    "pub:0179": {
+      "prefix": "pub",
+      "year": 2011,
+      "titles": [
+        "application of the redundant servomotor approach to design of path generator with dynamic performance improvement"
+      ]
+    },
+    "pub:0180": {
+      "prefix": "pub",
+      "year": 2011,
+      "titles": [
+        "necessary and sufficient conditions for consensus of double-integrator multi-agent systems with measurement noises"
+      ]
+    },
+    "pub:0181": {
+      "prefix": "pub",
+      "year": 2011,
+      "titles": [
+        "recurrent neural network for non-smooth convex optimization problems with application to the identification of genetic regulatory networks"
+      ]
+    },
+    "pub:0182": {
+      "prefix": "pub",
+      "year": 2011,
+      "titles": [
+        "output-feedback consensus control of linear multi-agent systems: a fixed topology"
+      ]
+    },
+    "pub:0183": {
+      "prefix": "pub",
+      "year": 2010,
+      "titles": [
+        "formation control and switching for multiple robots in uncertain environments"
+      ]
+    },
+    "pub:0184": {
+      "prefix": "pub",
+      "year": 2010,
+      "titles": [
+        "neural-network-based adaptive leader-following control for multi-agent systems with uncertainties"
+      ]
+    },
+    "pub:0185": {
+      "prefix": "pub",
+      "year": 2010,
+      "titles": [
+        "multi-criteria optimization for coordination of redundant robots using a dual neural network"
+      ]
+    },
+    "pub:0186": {
+      "prefix": "pub",
+      "year": 2009,
+      "titles": [
+        "adaptive neural network tracking control for manipulators with uncertain kinematics, dynamics and actuator model"
+      ]
+    },
+    "pub:0187": {
+      "prefix": "pub",
+      "year": 2009,
+      "titles": [
+        "a delayed projection neural network for solving linear variational inequalities"
+      ]
+    },
+    "pub:0188": {
+      "prefix": "pub",
+      "year": 2009,
+      "titles": [
+        "adaptive control of an electrically driven nonholonomic mobile robot via backstepping and fuzzy approach"
+      ]
+    },
+    "pub:0189": {
+      "prefix": "pub",
+      "year": 2009,
+      "titles": [
+        "a simplified neural network for linear matrix inequality problems"
+      ]
+    },
+    "pub:0190": {
+      "prefix": "pub",
+      "year": 2009,
+      "titles": [
+        "decentralized robust adaptive control for the multiagent system consensus problem using neural networks"
+      ]
+    },
+    "pub:0191": {
+      "prefix": "pub",
+      "year": 2009,
+      "titles": [
+        "solving linear variational inequalities by projection neural network with time-varying delays"
+      ]
+    },
+    "pub:0192": {
+      "prefix": "pub",
+      "year": 2008,
+      "titles": [
+        "online mapping with a mobile robot in dynamic and unknown environments"
+      ]
+    },
+    "pub:0193": {
+      "prefix": "pub",
+      "year": 2008,
+      "titles": [
+        "a neutral-type delayed projection neural network for solving nonlinear variational inequalities"
+      ]
+    },
+    "pub:0194": {
+      "prefix": "pub",
+      "year": 2008,
+      "titles": [
+        "a behavior controller for mobile robot based on spiking neural networks"
+      ]
+    },
+    "pub:0195": {
+      "prefix": "pub",
+      "year": 2007,
+      "titles": [
+        "a recurrent neural network for hierarchical control of interconnected dynamic systems"
+      ]
+    },
+    "pub:0196": {
+      "prefix": "pub",
+      "year": 2007,
+      "titles": [
+        "constrained multi-variable generalized predictive control using a dual neural network"
+      ]
+    },
+    "pub:0197": {
+      "prefix": "pub",
+      "year": 2007,
+      "titles": [
+        "corridor-scene classifying methods for mobile robot based on multi-sonar sensor information fusion"
+      ]
+    },
+    "pub:0198": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "stf-dianet: a spatial-frequency and temporal fusion network for adjacent-frame guided diaphragm ultrasound segmentation"
+      ]
+    },
+    "pub:0199": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "feeling the unexpected: restacvla for contact-rich manipulation via residual tactile representation"
+      ]
+    },
+    "pub:0200": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "from reach to insert: tactile-augmented precision assembly under sub-millimeter tolerances"
+      ]
+    },
+    "pub:0201": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "art-pose2sim: an accurate real-time markerless biomechanical motion capture system"
+      ]
+    },
+    "pub:0202": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "a unified framework for occlusion reasoning and de-occlusion in open scene understanding"
+      ]
+    },
+    "pub:0203": {
+      "prefix": "pub",
+      "year": 2026,
+      "titles": [
+        "learning dynamical system-based robot motions from demonstrations via ode-driven diffeomorphic mappings"
+      ]
+    },
+    "pub:0204": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "neural-lyapunov fusion: stable dynamical system learning for robotic motion generation"
+      ]
+    },
+    "pub:0205": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "eic framework for hand exoskeletons based on a multimodal large language model"
+      ]
+    },
+    "pub:0206": {
+      "prefix": "pub",
+      "year": 2025,
+      "titles": [
+        "robust dynamical systems learning for robot-assisted point-to-point rehabilitation training"
+      ]
+    },
+    "pub:0207": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "focws: a high sensitive flexible optical curvature sensor inspired by arthropod sensory systems"
+      ]
+    },
+    "pub:0208": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "a light waveguide bending sensor with a high sensing range and high sensitivity"
+      ]
+    },
+    "pub:0209": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "learning a stable dynamic system with a lyapunov energy function for demonstratives using neural networks"
+      ]
+    },
+    "pub:0210": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "data-based iterative learning control: a nonconservative approach via lmi techniques"
+      ]
+    },
+    "pub:0211": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "encoding variable stiffness skills with interaction force and motion information for robot-environment interaction"
+      ]
+    },
+    "pub:0212": {
+      "prefix": "pub",
+      "year": 2024,
+      "titles": [
+        "boosting personalized musculoskeletal modeling with deep transfer learning: a case study"
+      ]
+    },
+    "pub:0213": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "a novel dynamic movement primitives for learning from demonstrations"
+      ]
+    },
+    "pub:0214": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "cooperative filtering with range measurements: a distributed constrained zonotopic method"
+      ]
+    },
+    "pub:0215": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "design an assistive hand exoskeleton based on the principles of the human hand grasp"
+      ]
+    },
+    "pub:0216": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "a compliant elbow exoskeleton with an sea at interaction port"
+      ]
+    },
+    "pub:0217": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "learning stable nonlinear dynamical system from one demonstration"
+      ]
+    },
+    "pub:0218": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "learning english writing skills from images"
+      ]
+    },
+    "pub:0219": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "a two-dimensional reticular core optical waveguide sensor for tactile and positioning sensing"
+      ]
+    },
+    "pub:0220": {
+      "prefix": "pub",
+      "year": 2023,
+      "titles": [
+        "iterative assist-as-needed control with skill learning for physical human-robot interaction"
+      ]
+    },
+    "pub:0221": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "an automatic hand rehabilitation assessment system: implementation and experiments"
+      ]
+    },
+    "pub:0222": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "a time-series augmentation method based on empirical mode decomposition and integrated lstm neural network"
+      ]
+    },
+    "pub:0223": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "evolution of opinions with estimation and interference"
+      ]
+    },
+    "pub:0224": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "hand position tracking based on optimized consistent extended kalman filter"
+      ]
+    },
+    "pub:0225": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "design of a novel flexible assistive hand exoskeleton"
+      ]
+    },
+    "pub:0226": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "quantitative taxonomy of hand kinematics based on long short-term memory neural network"
+      ]
+    },
+    "pub:0227": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "online adaptive and attention-based reference path generation for upper-limb rehabilitation robot"
+      ]
+    },
+    "pub:0228": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "a convolutional neural network with multi-scale kernel and feature fusion for semg-based gesture recognition"
+      ]
+    },
+    "pub:0229": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "optimal defense resource allocation and geographically feasible hexagonal topology construction for power grid security"
+      ]
+    },
+    "pub:0230": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "passive hand rehabilitation training through robots: an iterative learning control approach"
+      ]
+    },
+    "pub:0231": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "ucas-hand: an underactuated powered hand exoskeleton for assisting grasping task"
+      ]
+    },
+    "pub:0232": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "adaptive takagi-sugeno fuzzy model for pneumatic artificial muscles"
+      ]
+    },
+    "pub:0233": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "disturbance observer based control for an underwater biomimetic vehicle-manipulator system with mismatched disturbances"
+      ]
+    },
+    "pub:0234": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "group consensus for euler-lagrange multi-agent systems with dynamic event-triggered control"
+      ]
+    },
+    "pub:0235": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "energy based optimal dynamic stealth false data injection attacks on the smart grid"
+      ]
+    },
+    "pub:0236": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "data-driven hydrodynamic modeling for a flippers-driven underwater vehicle-manipulator system"
+      ]
+    },
+    "pub:0237": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "design and control of an index finger exoskeleton with cable-driven translational joints"
+      ]
+    },
+    "pub:0238": {
+      "prefix": "pub",
+      "year": 2020,
+      "titles": [
+        "a fast compression algorithm based on the variable block for 3d point cloud data"
+      ]
+    },
+    "pub:0239": {
+      "prefix": "pub",
+      "year": 2019,
+      "titles": [
+        "design and validation of an asymmetric bowden-cable-driven series elastic actuator"
+      ]
+    },
+    "pub:0240": {
+      "prefix": "pub",
+      "year": 2019,
+      "titles": [
+        "mirror-training of a cable-driven hand rehabilitation robot based on surface electromyography (semg)"
+      ]
+    },
+    "pub:0241": {
+      "prefix": "pub",
+      "year": 2019,
+      "titles": [
+        "adaptive neural admittance control for collision avoidance in human-robot collaborative tasks"
+      ]
+    },
+    "pub:0242": {
+      "prefix": "pub",
+      "year": 2019,
+      "titles": [
+        "analysis of opinion dynamics in social networks subject to time-varying topologies"
+      ]
+    },
+    "pub:0243": {
+      "prefix": "pub",
+      "year": 2019,
+      "titles": [
+        "a composite controller for piezoelectric actuators based on action dependent dual heuristic programming and model predictive control"
+      ]
+    },
+    "pub:0244": {
+      "prefix": "pub",
+      "year": 2019,
+      "titles": [
+        "piezoelectric single crystal-based nano-scale actuator and its amplifying mechanism"
+      ]
+    },
+    "pub:0245": {
+      "prefix": "pub",
+      "year": 2019,
+      "titles": [
+        "dual arm cooperation based on visual servo control"
+      ]
+    },
+    "pub:0246": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "a virtual reality based training and assessment system for hand rehabilitation"
+      ]
+    },
+    "pub:0247": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "brain slices microscopic detection using simplified ssd with cycle-gan data augmentation"
+      ]
+    },
+    "pub:0248": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "a fusion measurement method based on kalman filter with improved state block and neural network for nanometer displacement"
+      ]
+    },
+    "pub:0249": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "sampled-data based mean square bipartite consensus of double-integrator multi-agent systems with measurement noises"
+      ]
+    },
+    "pub:0250": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "spiking-neural-network based fugl-meyer hand gesture recognition for wearable hand rehabilitation robot"
+      ]
+    },
+    "pub:0251": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "a projection-based algorithm for constrained l1- minimization optimization with application to sparse signal reconstruction"
+      ]
+    },
+    "pub:0252": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "multiple performance analysis for nonlinear networked control systems with limited channels"
+      ]
+    },
+    "pub:0253": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "a neural network based modelling approach for a piezoelectric-actuated stick-slip positioning device"
+      ]
+    },
+    "pub:0254": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "task-space adaptive dynamic modularity control of free-floating space manipulators"
+      ]
+    },
+    "pub:0255": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "an iterative learning controller for a cable-driven hand rehabilitation robot"
+      ]
+    },
+    "pub:0256": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "development of a power line inspection robot with hybrid operation modes"
+      ]
+    },
+    "pub:0257": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "hand gesture recognition using myo armhand"
+      ]
+    },
+    "pub:0258": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "a composite controller for piezoelectric actuators with model predictive control and hysteresis compensation"
+      ]
+    },
+    "pub:0259": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "preliminary study on the design and control of a pneumatically-actuated hand rehabilitation device"
+      ]
+    },
+    "pub:0260": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "towards robot-assisted post-stroke hand rehabilitation: fugl-meyer gesture recognition using semg"
+      ]
+    },
+    "pub:0261": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "operation condition design based on the qualitative and quantitative analysis for glycosylation reactions"
+      ]
+    },
+    "pub:0262": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "leader-following consensus of multi-agent systems with dynamic leader and measurement noises"
+      ]
+    },
+    "pub:0263": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "set-valued system identification methods in retrospective cohort study and applications to gwas"
+      ]
+    },
+    "pub:0264": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "neuro-adaptive containment seeking of multiple networking agents with unknown dynamics"
+      ]
+    },
+    "pub:0265": {
+      "prefix": "pub",
+      "year": 2017,
+      "titles": [
+        "a fast and stable guidewire model for minimally invasive vascular surgery based on lagrange multipliers"
+      ]
+    },
+    "pub:0266": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "an semg-driven neuromuskeloskeletal model of upper limb for rehabilitation robot control"
+      ]
+    },
+    "pub:0267": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "design and dynamic analysis for amoeba-like robot’s turning-mechanism applied with spring and damp system"
+      ]
+    },
+    "pub:0268": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "ϵ-svr-based estimation for the motion trajectory of human lower limb using acceleration signals"
+      ]
+    },
+    "pub:0269": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "teleoperation control of baxter robot based on human motion capture"
+      ]
+    },
+    "pub:0270": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "convergence rate of leader-following consensus of networks of discrete-time linear agents in noisy environments"
+      ]
+    },
+    "pub:0271": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "neural-network based model predictive control for piezoelectric-actuated stick-slip micro-positioning devices"
+      ]
+    },
+    "pub:0272": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "neural learning enhanced teleoperation control of robots with uncertainties"
+      ]
+    },
+    "pub:0273": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "an active disturbance rejection controller with hysteresis compensation for piezoelectric actuators"
+      ]
+    },
+    "pub:0274": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "distributed tracking control of uncertain multiple manipulators under switching topologies using neural networks"
+      ]
+    },
+    "pub:0275": {
+      "prefix": "pub",
+      "year": 2016,
+      "titles": [
+        "learning time-optimal anti-swing trajectories for overhead crane systems"
+      ]
+    },
+    "pub:0276": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "continuous-time multi-agent network for distributed least absolute deviation"
+      ]
+    },
+    "pub:0277": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "shared control for teleoperation enhanced by autonomous obstacle avoidance of robot manipulator"
+      ]
+    },
+    "pub:0278": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "leader-following consensus of discrete-time linear multi-agent systems with communication noises"
+      ]
+    },
+    "pub:0279": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "coordinated transportation of a group of unmanned ground vehicles"
+      ]
+    },
+    "pub:0280": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "an inversion-free model predictive control with error compensation for piezoelectric actuators"
+      ]
+    },
+    "pub:0281": {
+      "prefix": "pub",
+      "year": 2015,
+      "titles": [
+        "an inversion-free fuzzy predictive control for piezoelectric actuators"
+      ]
+    },
+    "pub:0282": {
+      "prefix": "pub",
+      "year": 2014,
+      "titles": [
+        "teleoperation of humanoid baxter robot using haptic feedback"
+      ],
+      "doi": "10.1109/mfi.2014.6997721"
+    },
+    "pub:0283": {
+      "prefix": "pub",
+      "year": 2014,
+      "titles": [
+        "second-order consensus of networked mechanical systems with communication delays"
+      ]
+    },
+    "pub:0284": {
+      "prefix": "pub",
+      "year": 2014,
+      "titles": [
+        "leader-following output consensus in a network of linear agents with communication noises"
+      ]
+    },
+    "pub:0285": {
+      "prefix": "pub",
+      "year": 2014,
+      "titles": [
+        "polynomial trajectory tracking of networked euler-lagrange systems"
+      ]
+    },
+    "pub:0286": {
+      "prefix": "pub",
+      "year": 2014,
+      "titles": [
+        "dynamic behavior analysis on siso multi-agent systems in a noisy environment"
+      ]
+    },
+    "pub:0287": {
+      "prefix": "pub",
+      "year": 2014,
+      "titles": [
+        "containment control of double-integrator multi-agent systems with aperiodic sampling: a small-gain theorem based method"
+      ]
+    },
+    "pub:0288": {
+      "prefix": "pub",
+      "year": 2014,
+      "titles": [
+        "stochastic consensus of linear multi-agent systems: communication noises and markovian switching topologies"
+      ]
+    },
+    "pub:0289": {
+      "prefix": "pub",
+      "year": 2013,
+      "titles": [
+        "neurocuberehab: a pilot study for eeg classification in rehabilitation practice based on spiking neural networks"
+      ]
+    },
+    "pub:0290": {
+      "prefix": "pub",
+      "year": 2013,
+      "titles": [
+        "an enhanced dual-finger robotic hand for catheter manipulating in vascular intervention: a preliminary study"
+      ]
+    },
+    "pub:0291": {
+      "prefix": "pub",
+      "year": 2013,
+      "titles": [
+        "containment control with multiple interacting leaders under switching topologies"
+      ]
+    },
+    "pub:0292": {
+      "prefix": "pub",
+      "year": 2013,
+      "titles": [
+        "consensus tracking of general linear multi-agent systems: fast sliding-mode algorithms"
+      ]
+    },
+    "pub:0293": {
+      "prefix": "pub",
+      "year": 2013,
+      "titles": [
+        "necessary and sufficient conditions for solving the leader-following problem of multi-agent systems with communication noises"
+      ]
+    },
+    "pub:0294": {
+      "prefix": "pub",
+      "year": 2012,
+      "titles": [
+        "on consensus of linear multi-agent systems with switching topologies: a dynamic output feedback approach"
+      ]
+    },
+    "pub:0295": {
+      "prefix": "pub",
+      "year": 2012,
+      "titles": [
+        "a simple probabilistic spiking neuron model with hebbian learning rules"
+      ]
+    },
+    "pub:0296": {
+      "prefix": "pub",
+      "year": 2012,
+      "titles": [
+        "a sampled-data based average consensus protocol for double-integrator multi-agent systems with switching topologies and communication noises"
+      ]
+    },
+    "pub:0297": {
+      "prefix": "pub",
+      "year": 2011,
+      "titles": [
+        "image information extraction based on spiking neural networks"
+      ]
+    },
+    "pub:0298": {
+      "prefix": "pub",
+      "year": 2010,
+      "titles": [
+        "application of the design for control approach to hybrid actuation mechanical systems"
+      ]
+    },
+    "pub:0299": {
+      "prefix": "pub",
+      "year": 2010,
+      "titles": [
+        "adaptive neural network control of a 5 dof robot manipulator"
+      ]
+    },
+    "pub:0300": {
+      "prefix": "pub",
+      "year": 2010,
+      "titles": [
+        "correlation detection with firing rate estimation based on temporal coincidence coding"
+      ]
+    },
+    "pub:0301": {
+      "prefix": "pub",
+      "year": 2009,
+      "titles": [
+        "solving convex optimization problems using recurrent neural networks in finite time"
+      ]
+    },
+    "pub:0302": {
+      "prefix": "pub",
+      "year": 2008,
+      "titles": [
+        "decentralized adaptive leader-follower control of multi-manipulator system with uncertain dynamics"
+      ]
+    },
+    "pub:0303": {
+      "prefix": "pub",
+      "year": 2008,
+      "titles": [
+        "decentralized adaptive consensus control for multi-manipulator system with uncertain dynamics"
+      ]
+    },
+    "pub:0304": {
+      "prefix": "pub",
+      "year": 2008,
+      "titles": [
+        "adaptive dynamic surface control of a class of uncertain nonlinear systems in pure-feedback form using fuzzy backstepping approach"
+      ]
+    },
+    "pub:0305": {
+      "prefix": "pub",
+      "year": 2008,
+      "titles": [
+        "multi-agent based adaptive consensus control for multiple manipulators with kinematic uncertainties"
+      ]
+    },
+    "pub:0306": {
+      "prefix": "pub",
+      "year": 2008,
+      "titles": [
+        "a simplified recurrent neural network for solving nonlinear variational inequalities"
+      ]
+    },
+    "pub:0307": {
+      "prefix": "pub",
+      "year": 2008,
+      "titles": [
+        "adaptive neural network tracking control for manipulators with uncertainties"
+      ]
+    },
+    "pub:0308": {
+      "prefix": "pub",
+      "year": 2008,
+      "titles": [
+        "adaptive neural network tracking control of manipulators using quaternion feedback"
+      ]
+    },
+    "pub:0309": {
+      "prefix": "pub",
+      "year": 2007,
+      "titles": [
+        "a recurrent neural network for non-smooth nonlinear programming problems"
+      ]
+    },
+    "pub:0310": {
+      "prefix": "pub",
+      "year": 2006,
+      "titles": [
+        "relaxation labeling using an improved hopfield neural network"
+      ]
+    },
+    "pub:0311": {
+      "prefix": "pub",
+      "year": 2006,
+      "titles": [
+        "coordination of two redundant robots using a dual neural network"
+      ]
+    },
+    "pub:0312": {
+      "prefix": "pub",
+      "year": 2006,
+      "titles": [
+        "motion based image deblur using recurrent neural network for power transmission line inspection robot"
+      ]
+    },
+    "pub:0313": {
+      "prefix": "pub",
+      "year": 2007,
+      "titles": [
+        "location recognition using rpcl based on reduced visual feature sets"
+      ]
+    },
+    "pub:0314": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "a survey of the intelligent control of the upper limb rehabilitation exoskeleton"
+      ]
+    },
+    "pub:0315": {
+      "prefix": "pub",
+      "year": 2022,
+      "titles": [
+        "flexible tactile sensing technology and its application in medical rehabilitation robots"
+      ]
+    },
+    "pub:0316": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "attitude control for flapping wing micro aerial vehicle based on acp theory"
+      ]
+    },
+    "pub:0317": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "research on energy-saving mechanism of fish schooling: a review"
+      ]
+    },
+    "pub:0318": {
+      "prefix": "pub",
+      "year": 2021,
+      "titles": [
+        "overview of design and modeling of series elastic actuators with applications on robotics"
+      ]
+    },
+    "pub:0319": {
+      "prefix": "pub",
+      "year": 2018,
+      "titles": [
+        "spiking neural networks: model, learning algorithms and applications"
+      ]
+    },
+    "pub:0320": {
+      "prefix": "pub",
+      "year": 2011,
+      "titles": [
+        "multi-robot formation control in unknown environments based on intention reasoning"
+      ]
+    },
+    "tag:0001": {
+      "prefix": "tag",
+      "year": null,
+      "titles": [
+        "rehabilitation robot"
+      ]
+    },
+    "tag:0002": {
+      "prefix": "tag",
+      "year": null,
+      "titles": [
+        "human-robot interaction"
+      ]
+    },
+    "tag:0003": {
+      "prefix": "tag",
+      "year": null,
+      "titles": [
+        "tactile perception"
+      ]
+    },
+    "tag:0004": {
+      "prefix": "tag",
+      "year": null,
+      "titles": [
+        "intelligent control"
+      ]
+    },
+    "tag:0005": {
+      "prefix": "tag",
+      "year": null,
+      "titles": [
+        "neural networks"
+      ]
+    },
+    "work:0001": {
+      "prefix": "work",
+      "year": 2025,
+      "titles": [
+        "distinguished professor university of chinese academy of sciences"
+      ]
+    },
+    "work:0002": {
+      "prefix": "work",
+      "year": 2025,
+      "titles": [
+        "adjunct professor institute of automation, chinese academy of sciences"
+      ]
+    },
+    "work:0003": {
+      "prefix": "work",
+      "year": 2023,
+      "titles": [
+        "professor institute of automation, chinese academy of sciences"
+      ]
+    },
+    "work:0004": {
+      "prefix": "work",
+      "year": 2014,
+      "titles": [
+        "professor institute of automation, chinese academy of sciences"
+      ]
+    },
+    "work:0005": {
+      "prefix": "work",
+      "year": 2015,
+      "titles": [
+        "adjunct professor university of chinese academy of sciences"
+      ]
+    },
+    "work:0006": {
+      "prefix": "work",
+      "year": 2011,
+      "titles": [
+        "associate professor institute of automation, chinese academy of sciences"
+      ]
+    },
+    "work:0007": {
+      "prefix": "work",
+      "year": 2009,
+      "titles": [
+        "assistant professor institute of automation, chinese academy of sciences"
+      ]
+    },
+    "work:0008": {
+      "prefix": "work",
+      "year": 2010,
+      "titles": [
+        "post-doctoral research associate university of saskatchewan"
+      ]
+    },
+    "work:0009": {
+      "prefix": "work",
+      "year": 2010,
+      "titles": [
+        "post-doctoral research associate northeastern university"
+      ]
+    },
+    "work:0010": {
+      "prefix": "work",
+      "year": 2013,
+      "titles": [
+        "visiting scholar university of california at riverside"
+      ]
+    },
+    "work:0011": {
+      "prefix": "work",
+      "year": 2015,
+      "titles": [
+        "senior research associate the chinese university of hong kong"
+      ]
+    },
+    "work:0012": {
+      "prefix": "work",
+      "year": 2016,
+      "titles": [
+        "visiting scholar bournemouth university"
+      ]
+    },
+    "work:0013": {
+      "prefix": "work",
+      "year": 2017,
+      "titles": [
+        "visiting scholar texas a&m university at qatar"
+      ]
+    }
+  },
+  "uid_counter": {
+    "edu": 2,
+    "pub": 320,
+    "tag": 5,
+    "work": 13
   }
 }

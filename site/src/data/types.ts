@@ -117,6 +117,12 @@ export interface ItemSource {
 
 export interface CvItem<D = unknown> {
   id: string
+  /**
+   * 跨版本稳定的主键（如 `pub:0042`）。
+   * id 由标题派生，标题一改就变；uid 由登记簿分配，永远不变。
+   * 后台的修改、将来的深链都应该挂在 uid 上。
+   */
+  uid?: string
   order: number
   review: Review
   source: ItemSource

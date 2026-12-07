@@ -15,8 +15,24 @@
 """
 
 import argparse
+import json
 import sys
 from pathlib import Path
+
+# --profile 必须在导入 config 之前生效：config 在导入时就确定了 PDF 路径与输出目录。
+# 所以这里先扫一遍 argv，把它写进环境变量，再让下面的 import 去读。
+import os as _os
+
+
+def _preset_profile_from_argv() -> None:
+    for _i, _arg in enumerate(sys.argv):
+        if _arg == "--profile" and _i + 1 < len(sys.argv):
+            _os.environ["CV_PROFILE"] = sys.argv[_i + 1]
+        elif _arg.startswith("--profile="):
+            _os.environ["CV_PROFILE"] = _arg.split("=", 1)[1]
+
+
+_preset_profile_from_argv()
 
 from . import items as items_builder
 from . import (
@@ -46,6 +62,7 @@ from .config import (
     INPUT_PDF,
     ITEMS_JSON,
     ITEMS_TXT,
+    EDITS_JSON,
     OVERRIDES_JSON,
     RAW_JSON,
     RAW_TXT,
@@ -62,13 +79,22 @@ def build_parser() -> argparse.ArgumentParser:
     为什么单独成函数：测试里可以直接 import 它来检查参数定义，
     不必真的执行命令。
     """
+    # 公共参数：--profile 决定读哪份 profile（真正的解析在模块导入时已完成，
+    # 这里只是为了 argparse 认可这个参数，取到的值仅用于显示）
+    common = argparse.ArgumentParser(add_help=False)
+    common.add_argument(
+        "--profile",
+        default=None,
+        help="使用 profiles/<id>.json（也可用环境变量 CV_PROFILE，默认 long-cheng）",
+    )
+
     parser = argparse.ArgumentParser(
         prog="cvparser",
         description="学术 CV 解析器 —— 阶段 1 文本提取 / 阶段 2 章节识别",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
-    extract = sub.add_parser("extract", help="读取 PDF，输出 01_raw.json")
+    extract = sub.add_parser("extract", help="读取 PDF，输出 01_raw.json", parents=[common])
     extract.add_argument(
         "pdf",
         nargs="?",
@@ -94,7 +120,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
 
     # ---- Phase 2：章节识别 ----
-    sec = sub.add_parser("sections", help="读 01_raw.json，输出 02_sections.json")
+    sec = sub.add_parser("sections", help="读 01_raw.json，输出 02_sections.json", parents=[common])
     sec.add_argument(
         "--raw",
         default=str(RAW_JSON),
@@ -119,7 +145,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
 
     # ---- Phase 3：条目切分与解析 ----
-    itm = sub.add_parser("items", help="读 02_sections.json，输出 03_items.json")
+    itm = sub.add_parser("items", help="读 02_sections.json，输出 03_items.json", parents=[common])
     itm.add_argument("--sections", default=str(SECTIONS_JSON),
                      help="输入（Phase 2 产物）路径，默认 output/02_sections.json")
     itm.add_argument("--raw", default=str(RAW_JSON),
@@ -134,7 +160,7 @@ def build_parser() -> argparse.ArgumentParser:
                      help="输出文件已存在时报错退出，不覆盖")
 
     # ---- Phase 3 验算 ----
-    ver = sub.add_parser("verify", help="独立重算条目数并与 03_items.json 对账")
+    ver = sub.add_parser("verify", help="独立重算条目数并与 03_items.json 对账", parents=[common])
     ver.add_argument("--sections", default=str(SECTIONS_JSON),
                      help="02_sections.json 路径")
     ver.add_argument("--items", default=str(ITEMS_JSON),
@@ -143,7 +169,7 @@ def build_parser() -> argparse.ArgumentParser:
                      help="逐条核验表输出路径（默认 output/03_verification.csv）")
 
     # ---- Phase 4：生成面向网页的 cv.json ----
-    cv = sub.add_parser("cv", help="读 02/03，生成 cv.json（profile + collections）")
+    cv = sub.add_parser("cv", help="读 02/03，生成 cv.json（profile + collections）", parents=[common])
     cv.add_argument("--sections", default=str(SECTIONS_JSON), help="02_sections.json 路径")
     cv.add_argument("--items", default=str(ITEMS_JSON), help="03_items.json 路径")
     cv.add_argument("-o", "--out", default=str(CV_JSON), help="输出 cv.json 路径")
@@ -152,7 +178,7 @@ def build_parser() -> argparse.ArgumentParser:
     cv.add_argument("--overrides", default=str(OVERRIDES_JSON), help="人工覆盖表路径")
 
     # ---- 一键构建（Phase 4 收尾）----
-    build = sub.add_parser("build", help="一条命令跑完 extract → sections → items → cv")
+    build = sub.add_parser("build", help="一条命令跑完 extract → sections → items → cv", parents=[common])
     build.add_argument("pdf", nargs="?", default=str(INPUT_PDF), help="输入 PDF 路径")
     return parser
 
@@ -427,9 +453,29 @@ def _stage_items(state: dict) -> None:
     print(f"      {doc['meta']['stats']['items']} 条 → {ITEMS_JSON.name}")
 
 
+def _load_override_table(overrides_path) -> dict:
+    """覆盖表 = cms/overrides.json + cms/edits.json（Pages CMS 产物）。
+
+    两份都保留是有意的：
+        overrides.json —— 手工/脚本维护，键是 id 或 uid
+        edits.json     —— 后台表单维护，列表结构
+    合并时 edits 优先，但同一 uid 的字段会合并而不是整条替换。
+    """
+    table = overrides.load(overrides.ensure_file(overrides_path))
+
+    if EDITS_JSON.exists():
+        try:
+            edits_doc = json.loads(EDITS_JSON.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            print(f"[警告] cms/edits.json 读不了，已跳过：{exc}")
+        else:
+            table = overrides.merge(table, overrides.from_edits(edits_doc))
+
+    return table
+
 def _stage_cv(state: dict) -> None:
     registry = cv_ids.IdRegistry.load(ID_REGISTRY)
-    table = overrides.load(overrides.ensure_file(OVERRIDES_JSON))
+    table = _load_override_table(OVERRIDES_JSON)
     cv, build_report = build_cv.build(state["sections"], state["items"], registry, table)
     state["cv"], state["build_report"], state["registry"] = cv, build_report, registry
     state["cv_path"] = jsonio.save_json(cv, CV_JSON)
@@ -508,7 +554,7 @@ def _cmd_cv(args: argparse.Namespace) -> int:
     print("[2/4] 构建 profile 与 collections")
     registry = cv_ids.IdRegistry.load(args.registry)
     overrides_path = overrides.ensure_file(args.overrides)
-    table = overrides.load(overrides_path)
+    table = _load_override_table(overrides_path)
     cv, build_report = build_cv.build(sections_doc, items_doc, registry, table)
 
     print("[3/4] 校验")

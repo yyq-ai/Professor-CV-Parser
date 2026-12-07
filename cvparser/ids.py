@@ -16,12 +16,13 @@
 这个模块不依赖任何解析结果，纯字符串处理，方便单测。
 """
 
+import difflib
 import hashlib
 import json
 import re
 from pathlib import Path
 
-SCHEMA = 1
+SCHEMA = 2
 
 # 标题里允许出现在 slug 中的字符（其余一律转 -）
 _NON_SLUG = re.compile(r"[^a-z0-9]+")
@@ -96,6 +97,10 @@ class IdRegistry:
         data = data or {}
         self.by_fingerprint: dict[str, str] = dict(data.get("by_fingerprint", {}))
         self.by_id: dict[str, str] = dict(data.get("by_id", {}))
+        # uid：跨版本稳定的主键。id 会随标题变化，uid 不会。
+        self.uid_by_fingerprint: dict[str, str] = dict(data.get("uid_by_fingerprint", {}))
+        self.uids: dict[str, dict] = dict(data.get("uids", {}))
+        self.uid_counter: dict[str, int] = dict(data.get("uid_counter", {}))
 
     @classmethod
     def load(cls, path: Path | str) -> "IdRegistry":
@@ -113,7 +118,10 @@ class IdRegistry:
         path.parent.mkdir(parents=True, exist_ok=True)
         payload = {"schema": SCHEMA,
                    "by_fingerprint": dict(sorted(self.by_fingerprint.items())),
-                   "by_id": dict(sorted(self.by_id.items()))}
+                   "by_id": dict(sorted(self.by_id.items())),
+                   "uid_by_fingerprint": dict(sorted(self.uid_by_fingerprint.items())),
+                   "uids": dict(sorted(self.uids.items())),
+                   "uid_counter": dict(sorted(self.uid_counter.items()))}
         tmp = path.with_name(path.name + ".tmp")
         tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         tmp.replace(path)
@@ -147,3 +155,86 @@ class IdRegistry:
 
     def __len__(self) -> int:
         return len(self.by_id)
+
+
+    # ---------------- uid：跨版本稳定的主键 ----------------
+
+    FUZZY_THRESHOLD = 0.95
+
+    @staticmethod
+    def _normalize_title(text: str) -> str:
+        return " ".join((text or "").lower().replace("–", "-").split())
+
+    def _remember(self, uid: str, prefix: str, year, title: str, doi: str | None) -> None:
+        meta = self.uids.setdefault(uid, {"prefix": prefix, "year": year, "titles": []})
+        titles = meta.setdefault("titles", [])
+        norm = self._normalize_title(title)
+        if norm and norm not in titles:
+            titles.append(norm)
+        if doi:
+            meta["doi"] = doi.strip().lower()
+
+    @staticmethod
+    def _digits_differ(a: str, b: str) -> bool:
+        """两个标题的差异里是否包含数字。
+
+        为什么单独挡这一条：`Paper number 1` 和 `Paper number 2` 相似度高达 0.97，
+        但它们是两条不同的记录。凡是"只差一个数字"的，一律不合并。
+        """
+        for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b).get_opcodes():
+            if tag == "equal":
+                continue
+            if any(ch.isdigit() for ch in a[i1:i2] + b[j1:j2]):
+                return True
+        return False
+
+    def _fuzzy_match(self, prefix: str, year, title: str) -> str | None:
+        """同一栏目、同一年，标题高度相似 → 认为是"改了标题的同一条"。
+
+        为什么需要：id 由标题派生，标题一改就认不出来。
+        uid 要能跨过这种修改，必须靠内容相似度做匹配。
+        阈值取 0.95：只接受"改错字/大小写/标点"级别的差异，避免把两条不同论文并成一条。
+        """
+        norm = self._normalize_title(title)
+        if not norm:
+            return None
+        best, best_ratio = None, 0.0
+        for uid, meta in self.uids.items():
+            if meta.get("prefix") != prefix or meta.get("year") != year:
+                continue
+            for candidate in meta.get("titles", []):
+                if self._digits_differ(norm, candidate):
+                    continue
+                ratio = difflib.SequenceMatcher(None, norm, candidate).ratio()
+                if ratio > best_ratio:
+                    best, best_ratio = uid, ratio
+        return best if best_ratio >= self.FUZZY_THRESHOLD else None
+
+    def uid_for(self, fingerprint: str, *, prefix: str, year=None,
+                title: str = "", doi: str | None = None) -> str:
+        """取这条记录跨版本稳定的 uid。
+
+        匹配顺序：
+            1. 指纹命中（DOI / 年份+标题完全一致）→ 直接复用
+            2. 同栏目同年份、标题相似度 >= 0.95 → 复用（标题被修正过）
+            3. 都不命中 → 新建 uid
+        """
+        if fingerprint and fingerprint in self.uid_by_fingerprint:
+            uid = self.uid_by_fingerprint[fingerprint]
+            self._remember(uid, prefix, year, title, doi)
+            return uid
+
+        matched = self._fuzzy_match(prefix, year, title)
+        if matched:
+            if fingerprint:
+                self.uid_by_fingerprint[fingerprint] = matched
+            self._remember(matched, prefix, year, title, doi)
+            return matched
+
+        n = self.uid_counter.get(prefix, 0) + 1
+        self.uid_counter[prefix] = n
+        uid = f"{prefix}:{n:04d}"
+        if fingerprint:
+            self.uid_by_fingerprint[fingerprint] = uid
+        self._remember(uid, prefix, year, title, doi)
+        return uid

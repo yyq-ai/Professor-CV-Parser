@@ -344,6 +344,10 @@ def _publications_collection(section: dict, items: list[dict],
         fallback = hashlib.sha1(item["text_raw"].encode("utf-8")).hexdigest()
         proposed = ids.build_id("pub", fields, fallback_hash=fallback)
         item_id, _is_new = registry.assign(fingerprint, proposed)
+        uid = registry.uid_for(fingerprint, prefix="pub",
+                               year=fields.get("year"),
+                               title=fields.get("title") or "",
+                               doi=fields.get("doi"))
         seen.setdefault(fingerprint, (item_id, raw_hash))
 
         status = "inferred" if fields.get("title_source") == "eds_inferred" else "ok"
@@ -352,6 +356,7 @@ def _publications_collection(section: dict, items: list[dict],
 
         cv_items.append({
             "id": item_id,
+            "uid": uid,
             "order": position,
             "group": group_key,
             "review": {
@@ -407,8 +412,10 @@ def _tags_collection(section: dict, registry: ids.IdRegistry, order: int) -> dic
                 continue
             slug = ids.slugify(label) or "tag"
             item_id = registry.assign(f"tag:{slug}", f"tag:{slug}")[0]
+            uid = registry.uid_for(f"tag:{slug}", prefix="tag", year=None, title=label)
             items.append({
                 "id": item_id,
+                "uid": uid,
                 "order": len(items) + 1,
                 "review": {"status": "ok", "reasons": []},
                 "source": {"pages": [fragment["page"]],
@@ -439,10 +446,11 @@ def _work_collection(section: dict, records: list[dict],
         start_year = (fields.get("start") or {}).get("year")
         title_for_id = f"{fields.get('position') or ''} {fields.get('organization') or ''}".strip()
 
-        item_id = _assign(registry, "work", {"title": title_for_id, "year": start_year},
-                          record["text_raw"])
+        item_id, uid = _assign(registry, "work", {"title": title_for_id, "year": start_year},
+                               record["text_raw"])
         items.append({
             "id": item_id,
+            "uid": uid,
             "order": len(items) + 1,
             "review": _parser_review(fields),
             "source": _source(record),
@@ -482,10 +490,11 @@ def _education_collection(section: dict, records: list[dict],
         start_year = (fields.get("start") or {}).get("year")
         title_for_id = f"{fields.get('degree') or ''} {fields.get('institution') or ''}".strip()
 
-        item_id = _assign(registry, "edu", {"title": title_for_id, "year": start_year},
-                          record["text_raw"])
+        item_id, uid = _assign(registry, "edu", {"title": title_for_id, "year": start_year},
+                               record["text_raw"])
         items.append({
             "id": item_id,
+            "uid": uid,
             "order": len(items) + 1,
             "review": _parser_review(fields),
             "source": _source(record),
@@ -623,14 +632,21 @@ def _infer_profile_from_work(profile: dict, collections: list[dict]) -> dict:
     return profile
 
 
-def _assign(registry: ids.IdRegistry, prefix: str, entry: dict, raw_text: str) -> str:
-    """指纹 → 稳定 ID（与 Publications 同一套机制）。"""
+def _assign(registry: ids.IdRegistry, prefix: str, entry: dict, raw_text: str) -> tuple[str, str]:
+    """指纹 → (可读 id, 稳定 uid)。两者含义不同：
+
+    id   —— 由标题派生，人能看懂，但标题改了会变
+    uid  —— 登记簿分配的序号，跨版本不变，后台的修改挂在这上面
+    """
     fingerprint = ids.fingerprint(entry)
     if not fingerprint:
         fingerprint = ids.fingerprint_from_raw(raw_text)
     fallback = hashlib.sha1((raw_text or "").encode("utf-8")).hexdigest()
     proposed = ids.build_id(prefix, entry, fallback_hash=fallback)
-    return registry.assign(fingerprint, proposed)[0]
+    item_id = registry.assign(fingerprint, proposed)[0]
+    uid = registry.uid_for(fingerprint, prefix=prefix,
+                           year=entry.get("year"), title=entry.get("title") or "")
+    return item_id, uid
 
 
 def _items_by_section(items_doc: dict, section_type: str) -> list[dict]:

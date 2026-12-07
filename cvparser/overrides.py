@@ -80,6 +80,10 @@ def apply(collections: list[dict], profile: dict, table: dict) -> tuple[list[dic
     for collection in collections:
         for item in collection["items"]:
             index[item["id"]] = (collection["key"], item)
+            # uid 也进索引：后台（Pages CMS）按 uid 引用条目，
+            # 因为 id 会随标题变化，uid 不会。
+            if item.get("uid"):
+                index[item["uid"]] = (collection["key"], item)
 
     applied = []
     unapplied = []
@@ -136,3 +140,84 @@ def _unset_path(obj: dict, path: str) -> None:
         cursor = cursor[key]
     if keys[-1] in cursor:
         cursor[keys[-1]] = None
+
+
+# ---------------- CMS 表单（cms/edits.json）----------------
+
+# 允许在后台编辑的字段 → 在 cv.json 里的路径。
+# 只列"改了不会破坏结构"的字段；作者顺序、id、order 一律不开放。
+EDIT_FIELDS = [
+    ("title", "data.title"),
+    ("venue", "data.venue.name"),
+    ("volume", "data.volume"),
+    ("issue", "data.issue"),
+    ("pages", "data.pages"),
+    ("year", "data.year"),
+    ("note", "data.note"),
+]
+
+
+def _looks_numeric(value: str) -> bool:
+    return value.strip().lstrip("-").isdigit()
+
+
+def from_edits(edits_doc: dict) -> dict:
+    """把 CMS 的列表结构转成覆盖表。
+
+    输入（cms/edits.json）：
+        {"edits": [{"uid": "pub:0042", "title": "新标题", "hidden": false, ...}]}
+    输出（覆盖表）：
+        {"overrides": {"pub:0042": {"set": {"data.title": "新标题"}}}}
+
+    空字符串视为"不修改"，这样后台留空的字段不会把原文清空。
+    """
+    entries: dict[str, dict] = {}
+
+    for row in edits_doc.get("edits") or []:
+        uid = str(row.get("uid") or "").strip()
+        if not uid:
+            continue
+
+        entry: dict = {}
+        set_map: dict[str, object] = {}
+
+        for field, path in EDIT_FIELDS:
+            raw = row.get(field)
+            if raw is None:
+                continue
+            if isinstance(raw, str):
+                text = raw.strip()
+                if not text:
+                    continue
+                # 年份转数字，避免把 int 字段写成字符串
+                set_map[path] = int(text) if field == "year" and _looks_numeric(text) else text
+            else:
+                set_map[path] = raw
+
+        if set_map:
+            entry["set"] = set_map
+        if row.get("hidden"):
+            entry["delete"] = True
+        if row.get("confirm"):
+            entry["confirm"] = True
+
+        if entry:
+            entries[uid] = entry
+
+    return {"schema": 1, "overrides": entries}
+
+
+def merge(base: dict, extra: dict) -> dict:
+    """合并两份覆盖表：extra（CMS）优先，但同一 uid 的字段会合并而不是整条替换。"""
+    merged = {k: dict(v) for k, v in (base.get("overrides") or {}).items()}
+
+    for key, entry in (extra.get("overrides") or {}).items():
+        current = merged.setdefault(key, {})
+        if entry.get("set"):
+            current["set"] = {**(current.get("set") or {}), **entry["set"]}
+        if entry.get("confirm"):
+            current["confirm"] = True
+        if entry.get("delete"):
+            current["delete"] = True
+
+    return {"schema": base.get("schema", 1), "overrides": merged}

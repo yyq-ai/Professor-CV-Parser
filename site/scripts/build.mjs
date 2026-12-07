@@ -50,6 +50,7 @@ const ROUTES = [
   { path: 'funding', title: 'Funding & Project', desc: 'Funded research projects' },
   { path: 'cv', title: 'Curriculum Vitae', desc: 'Download the original curriculum vitae (PDF)' },
   { path: 'research', title: 'Research', desc: 'Research interests' },
+  { path: 'entries', title: 'Entry index', desc: 'Find the stable uid of any entry' },
 ]
 
 const esc = (s) =>
